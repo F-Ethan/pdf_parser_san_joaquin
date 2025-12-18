@@ -1,0 +1,9 @@
+input/
+logs/
+output/
+venv/
+**.csv
+**.pdf
+input/** 
+output/**
+logs/**

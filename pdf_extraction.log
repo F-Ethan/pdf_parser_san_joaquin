@@ -1,0 +1,1519 @@
+2025-12-04 15:09:37,706 - INFO - === PDF extraction script started ===
+2025-12-04 15:09:37,707 - INFO - === PDF extraction script started ===
+2025-12-04 15:09:37,709 - INFO - === PDF extraction script started ===
+2025-12-04 15:09:37,710 - INFO - === PDF extraction script started ===
+2025-12-04 15:09:37,715 - INFO - === PDF extraction script started ===
+2025-12-04 15:09:37,725 - INFO - === PDF extraction script started ===
+2025-12-04 15:09:37,752 - INFO - === PDF extraction script started ===
+2025-12-04 15:09:37,759 - INFO - === PDF extraction script started ===
+2025-12-04 15:09:37,931 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:37,932 - INFO - New contest: 2008 General Election Precinct report — Official
+2025-12-04 15:09:37,932 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:37,932 - INFO - Checking line for Office Groups: Page 9 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:37,932 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:37,932 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:37,932 - INFO - Checking line for Office Groups: Precinct 2 (Ballots Cast: 802)
+2025-12-04 15:09:37,932 - INFO - Precinct detected: 2, ballots: 802
+2025-12-04 15:09:37,932 - INFO - Checking line for Office Groups: STATE REPRESENTATIVE - DISTRICT 58, Vote For 1
+2025-12-04 15:09:37,932 - INFO - Checking line for Office Groups: Scott R. Tipton 340 63.08% 27 55.10% 117 64.64% 484 62.94%
+2025-12-04 15:09:37,932 - INFO - Checking line for Office Groups: Noelle Hagan 199 36.92% 22 44.90% 64 35.36% 285 37.06%
+2025-12-04 15:09:37,932 - INFO - Checking line for Office Groups: Cast Votes: 539 96.42% 49 94.23% 181 94.76% 769 95.89%
+2025-12-04 15:09:37,932 - INFO - Checking line for Office Groups: Over Votes: 1 0.18% 0 0.00% 0 0.00% 1 0.12%
+2025-12-04 15:09:37,932 - INFO - Checking line for Office Groups: Under Votes: 19 3.40% 3 5.77% 10 5.24% 32 3.99%
+2025-12-04 15:09:37,932 - INFO - Checking line for Office Groups: DISTRICT ATTORNEY - 7TH JUDICIAL DISTRICT, Vote For 1
+2025-12-04 15:09:37,932 - INFO - Checking line for Office Groups: Myrl Serra 392 100.00% 43 100.00% 134 100.00% 569 100.00%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: Cast Votes: 392 70.13% 43 82.69% 134 70.16% 569 70.95%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: Under Votes: 167 29.87% 9 17.31% 57 29.84% 233 29.05%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: COUNTY COMMISSIONER - DISTRICT 2, Vote For 1
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: Bruce Hovde 315 60.34% 28 56.00% 117 66.10% 460 61.42%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: D. Martin Watts 150 28.74% 20 40.00% 44 24.86% 214 28.57%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: Glenn P. Corrigan 42 8.05% 1 2.00% 12 6.78% 55 7.34%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: Milton Hood 15 2.87% 1 2.00% 4 2.26% 20 2.67%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: Cast Votes: 522 93.38% 50 96.15% 177 92.67% 749 93.39%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: Under Votes: 37 6.62% 2 3.85% 14 7.33% 53 6.61%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: COUNTY COMMISSIONER - DISTRICT 3, Vote For 1
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: R. Olen Lund 370 68.01% 28 56.00% 120 65.57% 518 66.67%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: Ed Marston 174 31.99% 22 44.00% 63 34.43% 259 33.33%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: Cast Votes: 544 97.32% 50 96.15% 183 95.81% 777 96.88%
+2025-12-04 15:09:37,933 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: Under Votes: 15 2.68% 2 3.85% 8 4.19% 25 3.12%
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: COUNTY ASSESSOR, Vote For 1
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: Gretchen Nicholoff 194 36.53% 22 43.14% 58 32.58% 274 36.05%
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: Debbie Griffith 337 63.47% 29 56.86% 120 67.42% 486 63.95%
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: Cast Votes: 531 94.99% 51 98.08% 178 93.19% 760 94.76%
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: Under Votes: 28 5.01% 1 1.92% 13 6.81% 42 5.24%
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: Shall Justice Allison H. Eid of the Colorado Supreme Court be retained in office?, Vote For 1
+2025-12-04 15:09:37,934 - INFO - New contest: Shall Justice Allison H. Eid of the Colorado Supreme Court be retained in office?, Vote For 1
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: YES 333 72.55% 30 68.18% 121 76.10% 484 73.11%
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: NO 126 27.45% 14 31.82% 38 23.90% 178 26.89%
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: Cast Votes: 459 82.11% 44 84.62% 159 83.25% 662 82.54%
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: Under Votes: 100 17.89% 8 15.38% 32 16.75% 140 17.46%
+2025-12-04 15:09:37,934 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:37,935 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:37,935 - INFO - Checking line for Office Groups: Page 9 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:37,935 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:37,935 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:37,935 - INFO - Checking line for Office Groups: Precinct 2 (Ballots Cast: 802)
+2025-12-04 15:09:37,935 - INFO - Checking line for Office Groups: STATE REPRESENTATIVE - DISTRICT 58, Vote For 1
+2025-12-04 15:09:37,936 - INFO - Checking line for Office Groups: Scott R. Tipton 340 63.08% 27 55.10% 117 64.64% 484 62.94%
+2025-12-04 15:09:37,936 - INFO - Row: Scott R. | Absentee | 340
+2025-12-04 15:09:37,936 - INFO - Row: Scott R. | Early | 27
+2025-12-04 15:09:37,936 - INFO - Row: Scott R. | Election Day | 117
+2025-12-04 15:09:37,936 - INFO - Row: Scott R. | Total | 484
+2025-12-04 15:09:37,936 - INFO - Checking line for Office Groups: Noelle Hagan 199 36.92% 22 44.90% 64 35.36% 285 37.06%
+2025-12-04 15:09:37,936 - INFO - Row: Noelle | Absentee | 199
+2025-12-04 15:09:37,936 - INFO - Row: Noelle | Early | 22
+2025-12-04 15:09:37,936 - INFO - Row: Noelle | Election Day | 64
+2025-12-04 15:09:37,936 - INFO - Row: Noelle | Total | 285
+2025-12-04 15:09:37,936 - INFO - Checking line for Office Groups: Cast Votes: 539 96.42% 49 94.23% 181 94.76% 769 95.89%
+2025-12-04 15:09:37,936 - INFO - Checking line for Office Groups: Over Votes: 1 0.18% 0 0.00% 0 0.00% 1 0.12%
+2025-12-04 15:09:37,936 - INFO - Checking line for Office Groups: Under Votes: 19 3.40% 3 5.77% 10 5.24% 32 3.99%
+2025-12-04 15:09:37,936 - INFO - Checking line for Office Groups: DISTRICT ATTORNEY - 7TH JUDICIAL DISTRICT, Vote For 1
+2025-12-04 15:09:37,936 - INFO - Checking line for Office Groups: Myrl Serra 392 100.00% 43 100.00% 134 100.00% 569 100.00%
+2025-12-04 15:09:37,936 - INFO - Row: Myrl | Absentee | 392
+2025-12-04 15:09:37,936 - INFO - Row: Myrl | Early | 43
+2025-12-04 15:09:37,936 - INFO - Row: Myrl | Election Day | 134
+2025-12-04 15:09:37,936 - INFO - Row: Myrl | Total | 569
+2025-12-04 15:09:37,937 - INFO - Checking line for Office Groups: Cast Votes: 392 70.13% 43 82.69% 134 70.16% 569 70.95%
+2025-12-04 15:09:37,937 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,937 - INFO - Checking line for Office Groups: Under Votes: 167 29.87% 9 17.31% 57 29.84% 233 29.05%
+2025-12-04 15:09:37,937 - INFO - Checking line for Office Groups: COUNTY COMMISSIONER - DISTRICT 2, Vote For 1
+2025-12-04 15:09:37,937 - INFO - Checking line for Office Groups: Bruce Hovde 315 60.34% 28 56.00% 117 66.10% 460 61.42%
+2025-12-04 15:09:37,937 - INFO - Row: Bruce | Absentee | 315
+2025-12-04 15:09:37,937 - INFO - Row: Bruce | Early | 28
+2025-12-04 15:09:37,937 - INFO - Row: Bruce | Election Day | 117
+2025-12-04 15:09:37,937 - INFO - Row: Bruce | Total | 460
+2025-12-04 15:09:37,937 - INFO - Checking line for Office Groups: D. Martin Watts 150 28.74% 20 40.00% 44 24.86% 214 28.57%
+2025-12-04 15:09:37,937 - INFO - Row: D. Martin | Absentee | 150
+2025-12-04 15:09:37,937 - INFO - Row: D. Martin | Early | 20
+2025-12-04 15:09:37,937 - INFO - Row: D. Martin | Election Day | 44
+2025-12-04 15:09:37,937 - INFO - Row: D. Martin | Total | 214
+2025-12-04 15:09:37,937 - INFO - Checking line for Office Groups: Glenn P. Corrigan 42 8.05% 1 2.00% 12 6.78% 55 7.34%
+2025-12-04 15:09:37,937 - INFO - Row: Glenn P. | Absentee | 42
+2025-12-04 15:09:37,937 - INFO - Row: Glenn P. | Early | 1
+2025-12-04 15:09:37,937 - INFO - Row: Glenn P. | Election Day | 12
+2025-12-04 15:09:37,937 - INFO - Row: Glenn P. | Total | 55
+2025-12-04 15:09:37,937 - INFO - Checking line for Office Groups: Milton Hood 15 2.87% 1 2.00% 4 2.26% 20 2.67%
+2025-12-04 15:09:37,937 - INFO - Row: Milton | Absentee | 15
+2025-12-04 15:09:37,937 - INFO - Row: Milton | Early | 1
+2025-12-04 15:09:37,937 - INFO - Row: Milton | Election Day | 4
+2025-12-04 15:09:37,937 - INFO - Row: Milton | Total | 20
+2025-12-04 15:09:37,937 - INFO - Checking line for Office Groups: Cast Votes: 522 93.38% 50 96.15% 177 92.67% 749 93.39%
+2025-12-04 15:09:37,937 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,937 - INFO - Checking line for Office Groups: Under Votes: 37 6.62% 2 3.85% 14 7.33% 53 6.61%
+2025-12-04 15:09:37,937 - INFO - Checking line for Office Groups: COUNTY COMMISSIONER - DISTRICT 3, Vote For 1
+2025-12-04 15:09:37,937 - INFO - Checking line for Office Groups: R. Olen Lund 370 68.01% 28 56.00% 120 65.57% 518 66.67%
+2025-12-04 15:09:37,938 - INFO - Row: R. Olen | Absentee | 370
+2025-12-04 15:09:37,938 - INFO - Row: R. Olen | Early | 28
+2025-12-04 15:09:37,938 - INFO - Row: R. Olen | Election Day | 120
+2025-12-04 15:09:37,938 - INFO - Row: R. Olen | Total | 518
+2025-12-04 15:09:37,938 - INFO - Checking line for Office Groups: Ed Marston 174 31.99% 22 44.00% 63 34.43% 259 33.33%
+2025-12-04 15:09:37,938 - INFO - Row: Ed | Absentee | 174
+2025-12-04 15:09:37,938 - INFO - Row: Ed | Early | 22
+2025-12-04 15:09:37,938 - INFO - Row: Ed | Election Day | 63
+2025-12-04 15:09:37,938 - INFO - Row: Ed | Total | 259
+2025-12-04 15:09:37,938 - INFO - Checking line for Office Groups: Cast Votes: 544 97.32% 50 96.15% 183 95.81% 777 96.88%
+2025-12-04 15:09:37,938 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,938 - INFO - Checking line for Office Groups: Under Votes: 15 2.68% 2 3.85% 8 4.19% 25 3.12%
+2025-12-04 15:09:37,938 - INFO - Checking line for Office Groups: COUNTY ASSESSOR, Vote For 1
+2025-12-04 15:09:37,938 - INFO - Checking line for Office Groups: Gretchen Nicholoff 194 36.53% 22 43.14% 58 32.58% 274 36.05%
+2025-12-04 15:09:37,938 - INFO - Row: Gretchen | Absentee | 194
+2025-12-04 15:09:37,938 - INFO - Row: Gretchen | Early | 22
+2025-12-04 15:09:37,938 - INFO - Row: Gretchen | Election Day | 58
+2025-12-04 15:09:37,938 - INFO - Row: Gretchen | Total | 274
+2025-12-04 15:09:37,938 - INFO - Checking line for Office Groups: Debbie Griffith 337 63.47% 29 56.86% 120 67.42% 486 63.95%
+2025-12-04 15:09:37,938 - INFO - Row: Debbie | Absentee | 337
+2025-12-04 15:09:37,938 - INFO - Row: Debbie | Early | 29
+2025-12-04 15:09:37,938 - INFO - Row: Debbie | Election Day | 120
+2025-12-04 15:09:37,938 - INFO - Row: Debbie | Total | 486
+2025-12-04 15:09:37,938 - INFO - Checking line for Office Groups: Cast Votes: 531 94.99% 51 98.08% 178 93.19% 760 94.76%
+2025-12-04 15:09:37,938 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,938 - INFO - Checking line for Office Groups: Under Votes: 28 5.01% 1 1.92% 13 6.81% 42 5.24%
+2025-12-04 15:09:37,938 - INFO - Checking line for Office Groups: Shall Justice Allison H. Eid of the Colorado Supreme Court be retained in office?, Vote For 1
+2025-12-04 15:09:37,938 - INFO - Checking line for Office Groups: YES 333 72.55% 30 68.18% 121 76.10% 484 73.11%
+2025-12-04 15:09:37,939 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:37,939 - INFO - Row: YES | Absentee | 333
+2025-12-04 15:09:37,939 - INFO - Row: YES | Early | 30
+2025-12-04 15:09:37,939 - INFO - Row: YES | Election Day | 121
+2025-12-04 15:09:37,939 - INFO - Row: YES | Total | 484
+2025-12-04 15:09:37,939 - INFO - Checking line for Office Groups: NO 126 27.45% 14 31.82% 38 23.90% 178 26.89%
+2025-12-04 15:09:37,939 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:37,939 - INFO - Row: NO | Absentee | 126
+2025-12-04 15:09:37,939 - INFO - Row: NO | Early | 14
+2025-12-04 15:09:37,939 - INFO - Row: NO | Election Day | 38
+2025-12-04 15:09:37,939 - INFO - Row: NO | Total | 178
+2025-12-04 15:09:37,939 - INFO - Checking line for Office Groups: Cast Votes: 459 82.11% 44 84.62% 159 83.25% 662 82.54%
+2025-12-04 15:09:37,939 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,939 - INFO - Checking line for Office Groups: Under Votes: 100 17.89% 8 15.38% 32 16.75% 140 17.46%
+2025-12-04 15:09:37,958 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:37,958 - INFO - New contest: 2008 General Election Precinct report — Official
+2025-12-04 15:09:37,958 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:37,958 - INFO - Checking line for Office Groups: Page 1 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:37,958 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:37,958 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:37,958 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:37,958 - INFO - Precinct detected: 1, ballots: 752
+2025-12-04 15:09:37,958 - INFO - Checking line for Office Groups: PRESIDENTIAL ELECTORS, Vote For 1
+2025-12-04 15:09:37,958 - INFO - Checking line for Office Groups: John McCain / Sarah Palin 254 56.44% 61 61.00% 109 60.89% 424 58.16%
+2025-12-04 15:09:37,958 - INFO - Checking line for Office Groups: Barack Obama / Joe Biden 186 41.33% 37 37.00% 66 36.87% 289 39.64%
+2025-12-04 15:09:37,958 - INFO - Checking line for Office Groups: Chuck Baldwin / Darrell L. Castle 2 0.44% 0 0.00% 1 0.56% 3 0.41%
+2025-12-04 15:09:37,959 - INFO - Checking line for Office Groups: Bob Barr / Wayne A. Root 2 0.44% 0 0.00% 0 0.00% 2 0.27%
+2025-12-04 15:09:37,959 - INFO - Checking line for Office Groups: Cynthia McKinney / Rosa A. Clemente 0 0.00% 0 0.00% 1 0.56% 1 0.14%
+2025-12-04 15:09:37,959 - INFO - Checking line for Office Groups: Jonathan E. Allen / Jeffrey D. Stath 1 0.22% 0 0.00% 0 0.00% 1 0.14%
+2025-12-04 15:09:37,959 - INFO - Checking line for Office Groups: Gene C. Amondson / Leroy J. Pletten 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,959 - INFO - Checking line for Office Groups: James Harris / Alyson Kennedy 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,959 - INFO - Checking line for Office Groups: Charles Jay / Dan Sallis, Jr 2 0.44% 0 0.00% 0 0.00% 2 0.27%
+2025-12-04 15:09:37,959 - INFO - Checking line for Office Groups: Alan Keyes / Brian Rohrbough 2 0.44% 0 0.00% 0 0.00% 2 0.27%
+2025-12-04 15:09:37,959 - INFO - Checking line for Office Groups: Gloria La Riva / Robert Moses 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,959 - INFO - Checking line for Office Groups: Bradford Lyttle / Abraham Bassford 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,959 - INFO - Checking line for Office Groups: Frank Edward McEnulty / David Mangan 0 0.00% 1 1.00% 0 0.00% 1 0.14%
+2025-12-04 15:09:37,959 - INFO - Checking line for Office Groups: Brian Moore / Stewart A. Alexander 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,959 - INFO - Checking line for Office Groups: Ralph Nader / Matt Gonzalez 1 0.22% 1 1.00% 2 1.12% 4 0.55%
+2025-12-04 15:09:37,960 - INFO - Checking line for Office Groups: Thomas Robert Stevens / Alden Link 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,960 - INFO - Checking line for Office Groups: Cast Votes: 450 96.36% 100 100.00% 179 96.76% 729 96.94%
+2025-12-04 15:09:37,960 - INFO - Checking line for Office Groups: Over Votes: 6 1.28% 0 0.00% 4 2.16% 10 1.33%
+2025-12-04 15:09:37,960 - INFO - Checking line for Office Groups: Under Votes: 11 2.36% 0 0.00% 2 1.08% 13 1.73%
+2025-12-04 15:09:37,960 - INFO - Checking line for Office Groups: UNITED STATES SENATOR, Vote For 1
+2025-12-04 15:09:37,960 - INFO - Checking line for Office Groups: Bob Schaffer 217 48.76% 52 54.74% 101 57.39% 370 51.68%
+2025-12-04 15:09:37,960 - INFO - Checking line for Office Groups: Mark Udall 206 46.29% 39 41.05% 62 35.23% 307 42.88%
+2025-12-04 15:09:37,960 - INFO - Checking line for Office Groups: Bob Kinsey 4 0.90% 0 0.00% 4 2.27% 8 1.12%
+2025-12-04 15:09:37,961 - INFO - Checking line for Office Groups: Douglas "Dayhorse" Campbell 18 4.04% 4 4.21% 9 5.11% 31 4.33%
+2025-12-04 15:09:37,961 - INFO - Checking line for Office Groups: Gary Cooper (W) 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,961 - INFO - Checking line for Office Groups: Bruce E. Lohmiller (W) 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,961 - INFO - Checking line for Office Groups: Buddy Moore (W) 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,962 - INFO - Checking line for Office Groups: Cast Votes: 445 95.29% 95 95.00% 176 95.14% 716 95.21%
+2025-12-04 15:09:37,962 - INFO - Checking line for Office Groups: Over Votes: 2 0.43% 0 0.00% 1 0.54% 3 0.40%
+2025-12-04 15:09:37,962 - INFO - Checking line for Office Groups: Under Votes: 20 4.28% 5 5.00% 8 4.32% 33 4.39%
+2025-12-04 15:09:37,962 - INFO - Checking line for Office Groups: REPRESENTATIVE TO THE 111TH UNITED STATES CONGRESS - DISTRICT 3, Vote For 1
+2025-12-04 15:09:37,962 - INFO - Checking line for Office Groups: John T. Salazar 244 54.46% 43 44.79% 84 46.67% 371 51.24%
+2025-12-04 15:09:37,963 - INFO - Checking line for Office Groups: Wayne Wolf 204 45.54% 53 55.21% 96 53.33% 353 48.76%
+2025-12-04 15:09:37,963 - INFO - Checking line for Office Groups: Cast Votes: 448 95.93% 96 96.00% 180 97.30% 724 96.28%
+2025-12-04 15:09:37,963 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,963 - INFO - Checking line for Office Groups: Under Votes: 19 4.07% 4 4.00% 5 2.70% 28 3.72%
+2025-12-04 15:09:37,963 - INFO - Checking line for Office Groups: STATE BOARD OF EDUCATION - CONGRESSIONAL DISTRICT 3, Vote For 1
+2025-12-04 15:09:37,963 - INFO - Checking line for Office Groups: Jill L. Brake 176 42.41% 33 35.87% 65 37.79% 274 40.35%
+2025-12-04 15:09:37,963 - INFO - Checking line for Office Groups: Marcia Neal 239 57.59% 59 64.13% 107 62.21% 405 59.65%
+2025-12-04 15:09:37,963 - INFO - Checking line for Office Groups: Cast Votes: 415 88.87% 92 92.00% 172 92.97% 679 90.29%
+2025-12-04 15:09:37,963 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,963 - INFO - Checking line for Office Groups: Under Votes: 52 11.13% 8 8.00% 13 7.03% 73 9.71%
+2025-12-04 15:09:37,964 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:37,964 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:37,965 - INFO - Checking line for Office Groups: Page 1 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:37,965 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:37,965 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:37,965 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:37,965 - INFO - Checking line for Office Groups: PRESIDENTIAL ELECTORS, Vote For 1
+2025-12-04 15:09:37,965 - INFO - Checking line for Office Groups: John McCain / Sarah Palin 254 56.44% 61 61.00% 109 60.89% 424 58.16%
+2025-12-04 15:09:37,965 - INFO - Row: John McCain / Sarah | Absentee | 254
+2025-12-04 15:09:37,965 - INFO - Row: John McCain / Sarah | Early | 61
+2025-12-04 15:09:37,965 - INFO - Row: John McCain / Sarah | Election Day | 109
+2025-12-04 15:09:37,965 - INFO - Row: John McCain / Sarah | Total | 424
+2025-12-04 15:09:37,965 - INFO - Checking line for Office Groups: Barack Obama / Joe Biden 186 41.33% 37 37.00% 66 36.87% 289 39.64%
+2025-12-04 15:09:37,965 - INFO - Row: Barack Obama / Joe | Absentee | 186
+2025-12-04 15:09:37,965 - INFO - Row: Barack Obama / Joe | Early | 37
+2025-12-04 15:09:37,965 - INFO - Row: Barack Obama / Joe | Election Day | 66
+2025-12-04 15:09:37,965 - INFO - Row: Barack Obama / Joe | Total | 289
+2025-12-04 15:09:37,965 - INFO - Checking line for Office Groups: Chuck Baldwin / Darrell L. Castle 2 0.44% 0 0.00% 1 0.56% 3 0.41%
+2025-12-04 15:09:37,966 - INFO - Row: Chuck Baldwin / Darrell L. | Absentee | 2
+2025-12-04 15:09:37,966 - INFO - Row: Chuck Baldwin / Darrell L. | Early | 0
+2025-12-04 15:09:37,966 - INFO - Row: Chuck Baldwin / Darrell L. | Election Day | 1
+2025-12-04 15:09:37,966 - INFO - Row: Chuck Baldwin / Darrell L. | Total | 3
+2025-12-04 15:09:37,966 - INFO - Checking line for Office Groups: Bob Barr / Wayne A. Root 2 0.44% 0 0.00% 0 0.00% 2 0.27%
+2025-12-04 15:09:37,966 - INFO - Row: Bob Barr / Wayne A. | Absentee | 2
+2025-12-04 15:09:37,966 - INFO - Row: Bob Barr / Wayne A. | Early | 0
+2025-12-04 15:09:37,966 - INFO - Row: Bob Barr / Wayne A. | Election Day | 0
+2025-12-04 15:09:37,966 - INFO - Row: Bob Barr / Wayne A. | Total | 2
+2025-12-04 15:09:37,966 - INFO - Checking line for Office Groups: Cynthia McKinney / Rosa A. Clemente 0 0.00% 0 0.00% 1 0.56% 1 0.14%
+2025-12-04 15:09:37,966 - INFO - Row: Cynthia McKinney / Rosa A. | Absentee | 0
+2025-12-04 15:09:37,966 - INFO - Row: Cynthia McKinney / Rosa A. | Early | 0
+2025-12-04 15:09:37,966 - INFO - Row: Cynthia McKinney / Rosa A. | Election Day | 1
+2025-12-04 15:09:37,966 - INFO - Row: Cynthia McKinney / Rosa A. | Total | 1
+2025-12-04 15:09:37,966 - INFO - Checking line for Office Groups: Jonathan E. Allen / Jeffrey D. Stath 1 0.22% 0 0.00% 0 0.00% 1 0.14%
+2025-12-04 15:09:37,966 - INFO - Row: Jonathan E. Allen / Jeffrey D. | Absentee | 1
+2025-12-04 15:09:37,966 - INFO - Row: Jonathan E. Allen / Jeffrey D. | Early | 0
+2025-12-04 15:09:37,966 - INFO - Row: Jonathan E. Allen / Jeffrey D. | Election Day | 0
+2025-12-04 15:09:37,966 - INFO - Row: Jonathan E. Allen / Jeffrey D. | Total | 1
+2025-12-04 15:09:37,966 - INFO - Checking line for Office Groups: Gene C. Amondson / Leroy J. Pletten 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,966 - INFO - Row: Gene C. Amondson / Leroy J. | Absentee | 0
+2025-12-04 15:09:37,966 - INFO - Row: Gene C. Amondson / Leroy J. | Early | 0
+2025-12-04 15:09:37,966 - INFO - Row: Gene C. Amondson / Leroy J. | Election Day | 0
+2025-12-04 15:09:37,966 - INFO - Row: Gene C. Amondson / Leroy J. | Total | 0
+2025-12-04 15:09:37,966 - INFO - Checking line for Office Groups: James Harris / Alyson Kennedy 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,966 - INFO - Row: James Harris / Alyson | Absentee | 0
+2025-12-04 15:09:37,966 - INFO - Row: James Harris / Alyson | Early | 0
+2025-12-04 15:09:37,966 - INFO - Row: James Harris / Alyson | Election Day | 0
+2025-12-04 15:09:37,966 - INFO - Row: James Harris / Alyson | Total | 0
+2025-12-04 15:09:37,966 - INFO - Checking line for Office Groups: Charles Jay / Dan Sallis, Jr 2 0.44% 0 0.00% 0 0.00% 2 0.27%
+2025-12-04 15:09:37,966 - WARNING - No party found for candidate: Charles Jay / Dan Sallis, Jr
+2025-12-04 15:09:37,966 - INFO - Row: Charles Jay / Dan Sallis, Jr | Absentee | 2
+2025-12-04 15:09:37,967 - INFO - Row: Charles Jay / Dan Sallis, Jr | Early | 0
+2025-12-04 15:09:37,967 - INFO - Row: Charles Jay / Dan Sallis, Jr | Election Day | 0
+2025-12-04 15:09:37,967 - INFO - Row: Charles Jay / Dan Sallis, Jr | Total | 2
+2025-12-04 15:09:37,967 - INFO - Checking line for Office Groups: Alan Keyes / Brian Rohrbough 2 0.44% 0 0.00% 0 0.00% 2 0.27%
+2025-12-04 15:09:37,967 - INFO - Row: Alan Keyes / Brian | Absentee | 2
+2025-12-04 15:09:37,967 - INFO - Row: Alan Keyes / Brian | Early | 0
+2025-12-04 15:09:37,967 - INFO - Row: Alan Keyes / Brian | Election Day | 0
+2025-12-04 15:09:37,967 - INFO - Row: Alan Keyes / Brian | Total | 2
+2025-12-04 15:09:37,967 - INFO - Checking line for Office Groups: Gloria La Riva / Robert Moses 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,967 - INFO - Row: Gloria La Riva / Robert | Absentee | 0
+2025-12-04 15:09:37,967 - INFO - Row: Gloria La Riva / Robert | Early | 0
+2025-12-04 15:09:37,967 - INFO - Row: Gloria La Riva / Robert | Election Day | 0
+2025-12-04 15:09:37,967 - INFO - Row: Gloria La Riva / Robert | Total | 0
+2025-12-04 15:09:37,967 - INFO - Checking line for Office Groups: Bradford Lyttle / Abraham Bassford 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,967 - INFO - Row: Bradford Lyttle / Abraham | Absentee | 0
+2025-12-04 15:09:37,967 - INFO - Row: Bradford Lyttle / Abraham | Early | 0
+2025-12-04 15:09:37,967 - INFO - Row: Bradford Lyttle / Abraham | Election Day | 0
+2025-12-04 15:09:37,967 - INFO - Row: Bradford Lyttle / Abraham | Total | 0
+2025-12-04 15:09:37,967 - INFO - Checking line for Office Groups: Frank Edward McEnulty / David Mangan 0 0.00% 1 1.00% 0 0.00% 1 0.14%
+2025-12-04 15:09:37,967 - INFO - Row: Frank Edward McEnulty / David | Absentee | 0
+2025-12-04 15:09:37,967 - INFO - Row: Frank Edward McEnulty / David | Early | 1
+2025-12-04 15:09:37,967 - INFO - Row: Frank Edward McEnulty / David | Election Day | 0
+2025-12-04 15:09:37,967 - INFO - Row: Frank Edward McEnulty / David | Total | 1
+2025-12-04 15:09:37,967 - INFO - Checking line for Office Groups: Brian Moore / Stewart A. Alexander 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,967 - INFO - Row: Brian Moore / Stewart A. | Absentee | 0
+2025-12-04 15:09:37,967 - INFO - Row: Brian Moore / Stewart A. | Early | 0
+2025-12-04 15:09:37,967 - INFO - Row: Brian Moore / Stewart A. | Election Day | 0
+2025-12-04 15:09:37,968 - INFO - Row: Brian Moore / Stewart A. | Total | 0
+2025-12-04 15:09:37,968 - INFO - Checking line for Office Groups: Ralph Nader / Matt Gonzalez 1 0.22% 1 1.00% 2 1.12% 4 0.55%
+2025-12-04 15:09:37,968 - INFO - Row: Ralph Nader / Matt | Absentee | 1
+2025-12-04 15:09:37,968 - INFO - Row: Ralph Nader / Matt | Early | 1
+2025-12-04 15:09:37,968 - INFO - Row: Ralph Nader / Matt | Election Day | 2
+2025-12-04 15:09:37,968 - INFO - Row: Ralph Nader / Matt | Total | 4
+2025-12-04 15:09:37,968 - INFO - Checking line for Office Groups: Thomas Robert Stevens / Alden Link 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,968 - INFO - Row: Thomas Robert Stevens / Alden | Absentee | 0
+2025-12-04 15:09:37,968 - INFO - Row: Thomas Robert Stevens / Alden | Early | 0
+2025-12-04 15:09:37,968 - INFO - Row: Thomas Robert Stevens / Alden | Election Day | 0
+2025-12-04 15:09:37,968 - INFO - Row: Thomas Robert Stevens / Alden | Total | 0
+2025-12-04 15:09:37,968 - INFO - Checking line for Office Groups: Cast Votes: 450 96.36% 100 100.00% 179 96.76% 729 96.94%
+2025-12-04 15:09:37,968 - INFO - Checking line for Office Groups: Over Votes: 6 1.28% 0 0.00% 4 2.16% 10 1.33%
+2025-12-04 15:09:37,968 - INFO - Checking line for Office Groups: Under Votes: 11 2.36% 0 0.00% 2 1.08% 13 1.73%
+2025-12-04 15:09:37,968 - INFO - Checking line for Office Groups: UNITED STATES SENATOR, Vote For 1
+2025-12-04 15:09:37,969 - INFO - Checking line for Office Groups: Bob Schaffer 217 48.76% 52 54.74% 101 57.39% 370 51.68%
+2025-12-04 15:09:37,969 - INFO - Row: Bob | Absentee | 217
+2025-12-04 15:09:37,969 - INFO - Row: Bob | Early | 52
+2025-12-04 15:09:37,969 - INFO - Row: Bob | Election Day | 101
+2025-12-04 15:09:37,969 - INFO - Row: Bob | Total | 370
+2025-12-04 15:09:37,969 - INFO - Checking line for Office Groups: Mark Udall 206 46.29% 39 41.05% 62 35.23% 307 42.88%
+2025-12-04 15:09:37,969 - INFO - Row: Mark | Absentee | 206
+2025-12-04 15:09:37,969 - INFO - Row: Mark | Early | 39
+2025-12-04 15:09:37,969 - INFO - Row: Mark | Election Day | 62
+2025-12-04 15:09:37,969 - INFO - Row: Mark | Total | 307
+2025-12-04 15:09:37,969 - INFO - Checking line for Office Groups: Bob Kinsey 4 0.90% 0 0.00% 4 2.27% 8 1.12%
+2025-12-04 15:09:37,969 - INFO - Row: Bob | Absentee | 4
+2025-12-04 15:09:37,969 - INFO - Row: Bob | Early | 0
+2025-12-04 15:09:37,969 - INFO - Row: Bob | Election Day | 4
+2025-12-04 15:09:37,969 - INFO - Row: Bob | Total | 8
+2025-12-04 15:09:37,969 - INFO - Checking line for Office Groups: Douglas "Dayhorse" Campbell 18 4.04% 4 4.21% 9 5.11% 31 4.33%
+2025-12-04 15:09:37,970 - INFO - Row: Douglas "Dayhorse" | Absentee | 18
+2025-12-04 15:09:37,970 - INFO - Row: Douglas "Dayhorse" | Early | 4
+2025-12-04 15:09:37,970 - INFO - Row: Douglas "Dayhorse" | Election Day | 9
+2025-12-04 15:09:37,970 - INFO - Row: Douglas "Dayhorse" | Total | 31
+2025-12-04 15:09:37,970 - INFO - Checking line for Office Groups: Gary Cooper (W) 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,970 - WARNING - No party found for candidate: Gary Cooper (W)
+2025-12-04 15:09:37,970 - INFO - Row: Gary Cooper (W) | Absentee | 0
+2025-12-04 15:09:37,970 - INFO - Row: Gary Cooper (W) | Early | 0
+2025-12-04 15:09:37,970 - INFO - Row: Gary Cooper (W) | Election Day | 0
+2025-12-04 15:09:37,970 - INFO - Row: Gary Cooper (W) | Total | 0
+2025-12-04 15:09:37,970 - INFO - Checking line for Office Groups: Bruce E. Lohmiller (W) 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,970 - WARNING - No party found for candidate: Bruce E. Lohmiller (W)
+2025-12-04 15:09:37,970 - INFO - Row: Bruce E. Lohmiller (W) | Absentee | 0
+2025-12-04 15:09:37,970 - INFO - Row: Bruce E. Lohmiller (W) | Early | 0
+2025-12-04 15:09:37,970 - INFO - Row: Bruce E. Lohmiller (W) | Election Day | 0
+2025-12-04 15:09:37,970 - INFO - Row: Bruce E. Lohmiller (W) | Total | 0
+2025-12-04 15:09:37,970 - INFO - Checking line for Office Groups: Buddy Moore (W) 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,971 - WARNING - No party found for candidate: Buddy Moore (W)
+2025-12-04 15:09:37,971 - INFO - Row: Buddy Moore (W) | Absentee | 0
+2025-12-04 15:09:37,971 - INFO - Row: Buddy Moore (W) | Early | 0
+2025-12-04 15:09:37,971 - INFO - Row: Buddy Moore (W) | Election Day | 0
+2025-12-04 15:09:37,971 - INFO - Row: Buddy Moore (W) | Total | 0
+2025-12-04 15:09:37,971 - INFO - Checking line for Office Groups: Cast Votes: 445 95.29% 95 95.00% 176 95.14% 716 95.21%
+2025-12-04 15:09:37,971 - INFO - Checking line for Office Groups: Over Votes: 2 0.43% 0 0.00% 1 0.54% 3 0.40%
+2025-12-04 15:09:37,971 - INFO - Checking line for Office Groups: Under Votes: 20 4.28% 5 5.00% 8 4.32% 33 4.39%
+2025-12-04 15:09:37,971 - INFO - Checking line for Office Groups: REPRESENTATIVE TO THE 111TH UNITED STATES CONGRESS - DISTRICT 3, Vote For 1
+2025-12-04 15:09:37,971 - INFO - Checking line for Office Groups: John T. Salazar 244 54.46% 43 44.79% 84 46.67% 371 51.24%
+2025-12-04 15:09:37,971 - INFO - Row: John T. | Absentee | 244
+2025-12-04 15:09:37,971 - INFO - Row: John T. | Early | 43
+2025-12-04 15:09:37,971 - INFO - Row: John T. | Election Day | 84
+2025-12-04 15:09:37,971 - INFO - Row: John T. | Total | 371
+2025-12-04 15:09:37,971 - INFO - Checking line for Office Groups: Wayne Wolf 204 45.54% 53 55.21% 96 53.33% 353 48.76%
+2025-12-04 15:09:37,971 - INFO - Row: Wayne | Absentee | 204
+2025-12-04 15:09:37,971 - INFO - Row: Wayne | Early | 53
+2025-12-04 15:09:37,971 - INFO - Row: Wayne | Election Day | 96
+2025-12-04 15:09:37,971 - INFO - Row: Wayne | Total | 353
+2025-12-04 15:09:37,971 - INFO - Checking line for Office Groups: Cast Votes: 448 95.93% 96 96.00% 180 97.30% 724 96.28%
+2025-12-04 15:09:37,971 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,971 - INFO - Checking line for Office Groups: Under Votes: 19 4.07% 4 4.00% 5 2.70% 28 3.72%
+2025-12-04 15:09:37,971 - INFO - Checking line for Office Groups: STATE BOARD OF EDUCATION - CONGRESSIONAL DISTRICT 3, Vote For 1
+2025-12-04 15:09:37,971 - INFO - Checking line for Office Groups: Jill L. Brake 176 42.41% 33 35.87% 65 37.79% 274 40.35%
+2025-12-04 15:09:37,972 - INFO - Row: Jill L. | Absentee | 176
+2025-12-04 15:09:37,972 - INFO - Row: Jill L. | Early | 33
+2025-12-04 15:09:37,972 - INFO - Row: Jill L. | Election Day | 65
+2025-12-04 15:09:37,972 - INFO - Row: Jill L. | Total | 274
+2025-12-04 15:09:37,972 - INFO - Checking line for Office Groups: Marcia Neal 239 57.59% 59 64.13% 107 62.21% 405 59.65%
+2025-12-04 15:09:37,972 - INFO - Row: Marcia | Absentee | 239
+2025-12-04 15:09:37,972 - INFO - Row: Marcia | Early | 59
+2025-12-04 15:09:37,972 - INFO - Row: Marcia | Election Day | 107
+2025-12-04 15:09:37,972 - INFO - Row: Marcia | Total | 405
+2025-12-04 15:09:37,972 - INFO - Checking line for Office Groups: Cast Votes: 415 88.87% 92 92.00% 172 92.97% 679 90.29%
+2025-12-04 15:09:37,972 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:37,972 - INFO - Checking line for Office Groups: Under Votes: 52 11.13% 8 8.00% 13 7.03% 73 9.71%
+2025-12-04 15:09:38,076 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,077 - INFO - New contest: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: Page 10 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: Precinct 2 (Ballots Cast: 802)
+2025-12-04 15:09:38,077 - INFO - Precinct detected: 2, ballots: 802
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: Shall Justice Gregory J. Hobbs Jr. of the Colorado Supreme Court be retained in office?, Vote For 1
+2025-12-04 15:09:38,077 - INFO - New contest: Shall Justice Gregory J. Hobbs Jr. of the Colorado Supreme Court be retained in office?, Vote For 1
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: YES 319 71.36% 31 70.45% 118 75.64% 468 72.33%
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: NO 128 28.64% 13 29.55% 38 24.36% 179 27.67%
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: Cast Votes: 447 79.96% 44 84.62% 156 81.68% 647 80.67%
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: Under Votes: 112 20.04% 8 15.38% 35 18.32% 155 19.33%
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: Shall Judge Steven L. Bernard of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,077 - INFO - New contest: Shall Judge Steven L. Bernard of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: YES 310 71.10% 32 74.42% 113 72.90% 455 71.77%
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: NO 126 28.90% 11 25.58% 42 27.10% 179 28.23%
+2025-12-04 15:09:38,077 - INFO - Checking line for Office Groups: Cast Votes: 436 78.00% 43 82.69% 155 81.15% 634 79.05%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: Under Votes: 123 22.00% 9 17.31% 36 18.85% 168 20.95%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: Shall Judge David M. Furman of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,078 - INFO - New contest: Shall Judge David M. Furman of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: YES 311 71.17% 31 70.45% 110 71.43% 452 71.18%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: NO 126 28.83% 13 29.55% 44 28.57% 183 28.82%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: Cast Votes: 437 78.18% 44 84.62% 154 80.63% 635 79.18%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: Under Votes: 122 21.82% 8 15.38% 37 19.37% 167 20.82%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: Shall Judge Robert D. Hawthorne of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,078 - INFO - New contest: Shall Judge Robert D. Hawthorne of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: YES 281 65.50% 32 72.73% 114 74.51% 427 68.21%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: NO 148 34.50% 12 27.27% 39 25.49% 199 31.79%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: Cast Votes: 429 76.74% 44 84.62% 153 80.10% 626 78.05%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: Under Votes: 130 23.26% 8 15.38% 38 19.90% 176 21.95%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: Shall Judge Jerry N. Jones of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,078 - INFO - New contest: Shall Judge Jerry N. Jones of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: YES 298 69.46% 31 70.45% 110 71.90% 439 70.13%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: NO 131 30.54% 13 29.55% 43 28.10% 187 29.87%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: Cast Votes: 429 76.74% 44 84.62% 153 80.10% 626 78.05%
+2025-12-04 15:09:38,078 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: Under Votes: 130 23.26% 8 15.38% 38 19.90% 176 21.95%
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: Shall Judge Gilbert M. Roman of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,079 - INFO - New contest: Shall Judge Gilbert M. Roman of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: YES 289 67.21% 31 72.09% 113 73.86% 433 69.17%
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: NO 141 32.79% 12 27.91% 40 26.14% 193 30.83%
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: Cast Votes: 430 76.92% 43 82.69% 153 80.10% 626 78.05%
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: Over Votes: 1 0.18% 0 0.00% 0 0.00% 1 0.12%
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: Under Votes: 128 22.90% 9 17.31% 38 19.90% 175 21.82%
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: Page 10 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: Precinct 2 (Ballots Cast: 802)
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: Shall Justice Gregory J. Hobbs Jr. of the Colorado Supreme Court be retained in office?, Vote For 1
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: YES 319 71.36% 31 70.45% 118 75.64% 468 72.33%
+2025-12-04 15:09:38,079 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,079 - INFO - Row: YES | Absentee | 319
+2025-12-04 15:09:38,079 - INFO - Row: YES | Early | 31
+2025-12-04 15:09:38,079 - INFO - Row: YES | Election Day | 118
+2025-12-04 15:09:38,079 - INFO - Row: YES | Total | 468
+2025-12-04 15:09:38,079 - INFO - Checking line for Office Groups: NO 128 28.64% 13 29.55% 38 24.36% 179 27.67%
+2025-12-04 15:09:38,080 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,080 - INFO - Row: NO | Absentee | 128
+2025-12-04 15:09:38,080 - INFO - Row: NO | Early | 13
+2025-12-04 15:09:38,080 - INFO - Row: NO | Election Day | 38
+2025-12-04 15:09:38,080 - INFO - Row: NO | Total | 179
+2025-12-04 15:09:38,080 - INFO - Checking line for Office Groups: Cast Votes: 447 79.96% 44 84.62% 156 81.68% 647 80.67%
+2025-12-04 15:09:38,080 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,080 - INFO - Checking line for Office Groups: Under Votes: 112 20.04% 8 15.38% 35 18.32% 155 19.33%
+2025-12-04 15:09:38,080 - INFO - Checking line for Office Groups: Shall Judge Steven L. Bernard of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,080 - INFO - Checking line for Office Groups: YES 310 71.10% 32 74.42% 113 72.90% 455 71.77%
+2025-12-04 15:09:38,080 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,080 - INFO - Row: YES | Absentee | 310
+2025-12-04 15:09:38,080 - INFO - Row: YES | Early | 32
+2025-12-04 15:09:38,080 - INFO - Row: YES | Election Day | 113
+2025-12-04 15:09:38,080 - INFO - Row: YES | Total | 455
+2025-12-04 15:09:38,080 - INFO - Checking line for Office Groups: NO 126 28.90% 11 25.58% 42 27.10% 179 28.23%
+2025-12-04 15:09:38,080 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,080 - INFO - Row: NO | Absentee | 126
+2025-12-04 15:09:38,080 - INFO - Row: NO | Early | 11
+2025-12-04 15:09:38,080 - INFO - Row: NO | Election Day | 42
+2025-12-04 15:09:38,080 - INFO - Row: NO | Total | 179
+2025-12-04 15:09:38,080 - INFO - Checking line for Office Groups: Cast Votes: 436 78.00% 43 82.69% 155 81.15% 634 79.05%
+2025-12-04 15:09:38,080 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,080 - INFO - Checking line for Office Groups: Under Votes: 123 22.00% 9 17.31% 36 18.85% 168 20.95%
+2025-12-04 15:09:38,080 - INFO - Checking line for Office Groups: Shall Judge David M. Furman of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,080 - INFO - Checking line for Office Groups: YES 311 71.17% 31 70.45% 110 71.43% 452 71.18%
+2025-12-04 15:09:38,080 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,080 - INFO - Row: YES | Absentee | 311
+2025-12-04 15:09:38,080 - INFO - Row: YES | Early | 31
+2025-12-04 15:09:38,080 - INFO - Row: YES | Election Day | 110
+2025-12-04 15:09:38,080 - INFO - Row: YES | Total | 452
+2025-12-04 15:09:38,080 - INFO - Checking line for Office Groups: NO 126 28.83% 13 29.55% 44 28.57% 183 28.82%
+2025-12-04 15:09:38,080 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,080 - INFO - Row: NO | Absentee | 126
+2025-12-04 15:09:38,081 - INFO - Row: NO | Early | 13
+2025-12-04 15:09:38,081 - INFO - Row: NO | Election Day | 44
+2025-12-04 15:09:38,081 - INFO - Row: NO | Total | 183
+2025-12-04 15:09:38,081 - INFO - Checking line for Office Groups: Cast Votes: 437 78.18% 44 84.62% 154 80.63% 635 79.18%
+2025-12-04 15:09:38,081 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,081 - INFO - Checking line for Office Groups: Under Votes: 122 21.82% 8 15.38% 37 19.37% 167 20.82%
+2025-12-04 15:09:38,081 - INFO - Checking line for Office Groups: Shall Judge Robert D. Hawthorne of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,081 - INFO - Checking line for Office Groups: YES 281 65.50% 32 72.73% 114 74.51% 427 68.21%
+2025-12-04 15:09:38,081 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,081 - INFO - Row: YES | Absentee | 281
+2025-12-04 15:09:38,081 - INFO - Row: YES | Early | 32
+2025-12-04 15:09:38,081 - INFO - Row: YES | Election Day | 114
+2025-12-04 15:09:38,081 - INFO - Row: YES | Total | 427
+2025-12-04 15:09:38,081 - INFO - Checking line for Office Groups: NO 148 34.50% 12 27.27% 39 25.49% 199 31.79%
+2025-12-04 15:09:38,081 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,081 - INFO - Row: NO | Absentee | 148
+2025-12-04 15:09:38,081 - INFO - Row: NO | Early | 12
+2025-12-04 15:09:38,081 - INFO - Row: NO | Election Day | 39
+2025-12-04 15:09:38,081 - INFO - Row: NO | Total | 199
+2025-12-04 15:09:38,081 - INFO - Checking line for Office Groups: Cast Votes: 429 76.74% 44 84.62% 153 80.10% 626 78.05%
+2025-12-04 15:09:38,081 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,081 - INFO - Checking line for Office Groups: Under Votes: 130 23.26% 8 15.38% 38 19.90% 176 21.95%
+2025-12-04 15:09:38,081 - INFO - Checking line for Office Groups: Shall Judge Jerry N. Jones of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,081 - INFO - Checking line for Office Groups: YES 298 69.46% 31 70.45% 110 71.90% 439 70.13%
+2025-12-04 15:09:38,081 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,081 - INFO - Row: YES | Absentee | 298
+2025-12-04 15:09:38,081 - INFO - Row: YES | Early | 31
+2025-12-04 15:09:38,081 - INFO - Row: YES | Election Day | 110
+2025-12-04 15:09:38,081 - INFO - Row: YES | Total | 439
+2025-12-04 15:09:38,081 - INFO - Checking line for Office Groups: NO 131 30.54% 13 29.55% 43 28.10% 187 29.87%
+2025-12-04 15:09:38,081 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,081 - INFO - Row: NO | Absentee | 131
+2025-12-04 15:09:38,081 - INFO - Row: NO | Early | 13
+2025-12-04 15:09:38,081 - INFO - Row: NO | Election Day | 43
+2025-12-04 15:09:38,082 - INFO - Row: NO | Total | 187
+2025-12-04 15:09:38,082 - INFO - Checking line for Office Groups: Cast Votes: 429 76.74% 44 84.62% 153 80.10% 626 78.05%
+2025-12-04 15:09:38,082 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,082 - INFO - Checking line for Office Groups: Under Votes: 130 23.26% 8 15.38% 38 19.90% 176 21.95%
+2025-12-04 15:09:38,082 - INFO - Checking line for Office Groups: Shall Judge Gilbert M. Roman of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,082 - INFO - Checking line for Office Groups: YES 289 67.21% 31 72.09% 113 73.86% 433 69.17%
+2025-12-04 15:09:38,082 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,082 - INFO - Row: YES | Absentee | 289
+2025-12-04 15:09:38,082 - INFO - Row: YES | Early | 31
+2025-12-04 15:09:38,082 - INFO - Row: YES | Election Day | 113
+2025-12-04 15:09:38,082 - INFO - Row: YES | Total | 433
+2025-12-04 15:09:38,082 - INFO - Checking line for Office Groups: NO 141 32.79% 12 27.91% 40 26.14% 193 30.83%
+2025-12-04 15:09:38,082 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,082 - INFO - Row: NO | Absentee | 141
+2025-12-04 15:09:38,082 - INFO - Row: NO | Early | 12
+2025-12-04 15:09:38,082 - INFO - Row: NO | Election Day | 40
+2025-12-04 15:09:38,082 - INFO - Row: NO | Total | 193
+2025-12-04 15:09:38,082 - INFO - Checking line for Office Groups: Cast Votes: 430 76.92% 43 82.69% 153 80.10% 626 78.05%
+2025-12-04 15:09:38,082 - INFO - Checking line for Office Groups: Over Votes: 1 0.18% 0 0.00% 0 0.00% 1 0.12%
+2025-12-04 15:09:38,082 - INFO - Checking line for Office Groups: Under Votes: 128 22.90% 9 17.31% 38 19.90% 175 21.82%
+2025-12-04 15:09:38,082 - INFO - Chunk complete: 100 rows, 2 pages
+2025-12-04 15:09:38,094 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,094 - INFO - New contest: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,094 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: Page 2 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:38,095 - INFO - Precinct detected: 1, ballots: 752
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: STATE REPRESENTATIVE - DISTRICT 54, Vote For 1
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: Steve King 312 100.00% 79 100.00% 137 100.00% 528 100.00%
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: Cast Votes: 312 66.81% 79 79.00% 137 74.05% 528 70.21%
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: Under Votes: 155 33.19% 21 21.00% 48 25.95% 224 29.79%
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: DISTRICT ATTORNEY - 7TH JUDICIAL DISTRICT, Vote For 1
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: Myrl Serra 301 100.00% 78 100.00% 130 100.00% 509 100.00%
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: Cast Votes: 301 64.45% 78 78.00% 130 70.27% 509 67.69%
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: Under Votes: 166 35.55% 22 22.00% 55 29.73% 243 32.31%
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: COUNTY COMMISSIONER - DISTRICT 2, Vote For 1
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: Bruce Hovde 229 52.89% 58 63.04% 89 50.86% 376 53.71%
+2025-12-04 15:09:38,095 - INFO - Checking line for Office Groups: D. Martin Watts 149 34.41% 24 26.09% 42 24.00% 215 30.71%
+2025-12-04 15:09:38,096 - INFO - Checking line for Office Groups: Glenn P. Corrigan 47 10.85% 9 9.78% 42 24.00% 98 14.00%
+2025-12-04 15:09:38,096 - INFO - Checking line for Office Groups: Milton Hood 8 1.85% 1 1.09% 2 1.14% 11 1.57%
+2025-12-04 15:09:38,096 - INFO - Checking line for Office Groups: Cast Votes: 433 92.72% 92 92.00% 175 94.59% 700 93.09%
+2025-12-04 15:09:38,096 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,096 - INFO - Checking line for Office Groups: Under Votes: 34 7.28% 8 8.00% 10 5.41% 52 6.91%
+2025-12-04 15:09:38,096 - INFO - Checking line for Office Groups: COUNTY COMMISSIONER - DISTRICT 3, Vote For 1
+2025-12-04 15:09:38,096 - INFO - Checking line for Office Groups: R. Olen Lund 243 56.51% 70 74.47% 97 57.40% 410 59.16%
+2025-12-04 15:09:38,096 - INFO - Checking line for Office Groups: Ed Marston 187 43.49% 24 25.53% 72 42.60% 283 40.84%
+2025-12-04 15:09:38,096 - INFO - Checking line for Office Groups: Cast Votes: 430 92.08% 94 94.00% 169 91.35% 693 92.15%
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: Under Votes: 37 7.92% 6 6.00% 16 8.65% 59 7.85%
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: COUNTY ASSESSOR, Vote For 1
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: Gretchen Nicholoff 183 43.47% 26 28.26% 60 36.36% 269 39.68%
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: Debbie Griffith 238 56.53% 66 71.74% 105 63.64% 409 60.32%
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: Cast Votes: 421 90.15% 92 92.00% 165 89.19% 678 90.16%
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: Under Votes: 46 9.85% 8 8.00% 20 10.81% 74 9.84%
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: Shall Justice Allison H. Eid of the Colorado Supreme Court be retained in office?, Vote For 1
+2025-12-04 15:09:38,097 - INFO - New contest: Shall Justice Allison H. Eid of the Colorado Supreme Court be retained in office?, Vote For 1
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: YES 268 71.09% 63 74.12% 98 67.59% 429 70.68%
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: NO 109 28.91% 22 25.88% 47 32.41% 178 29.32%
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: Cast Votes: 377 80.73% 85 85.00% 145 78.38% 607 80.72%
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: Under Votes: 90 19.27% 15 15.00% 40 21.62% 145 19.28%
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: Page 2 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,097 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: STATE REPRESENTATIVE - DISTRICT 54, Vote For 1
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: Steve King 312 100.00% 79 100.00% 137 100.00% 528 100.00%
+2025-12-04 15:09:38,098 - INFO - Row: Steve | Absentee | 312
+2025-12-04 15:09:38,098 - INFO - Row: Steve | Early | 79
+2025-12-04 15:09:38,098 - INFO - Row: Steve | Election Day | 137
+2025-12-04 15:09:38,098 - INFO - Row: Steve | Total | 528
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: Cast Votes: 312 66.81% 79 79.00% 137 74.05% 528 70.21%
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: Under Votes: 155 33.19% 21 21.00% 48 25.95% 224 29.79%
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: DISTRICT ATTORNEY - 7TH JUDICIAL DISTRICT, Vote For 1
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: Myrl Serra 301 100.00% 78 100.00% 130 100.00% 509 100.00%
+2025-12-04 15:09:38,098 - INFO - Row: Myrl | Absentee | 301
+2025-12-04 15:09:38,098 - INFO - Row: Myrl | Early | 78
+2025-12-04 15:09:38,098 - INFO - Row: Myrl | Election Day | 130
+2025-12-04 15:09:38,098 - INFO - Row: Myrl | Total | 509
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: Cast Votes: 301 64.45% 78 78.00% 130 70.27% 509 67.69%
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: Under Votes: 166 35.55% 22 22.00% 55 29.73% 243 32.31%
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: COUNTY COMMISSIONER - DISTRICT 2, Vote For 1
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: Bruce Hovde 229 52.89% 58 63.04% 89 50.86% 376 53.71%
+2025-12-04 15:09:38,098 - INFO - Row: Bruce | Absentee | 229
+2025-12-04 15:09:38,098 - INFO - Row: Bruce | Early | 58
+2025-12-04 15:09:38,098 - INFO - Row: Bruce | Election Day | 89
+2025-12-04 15:09:38,098 - INFO - Row: Bruce | Total | 376
+2025-12-04 15:09:38,098 - INFO - Checking line for Office Groups: D. Martin Watts 149 34.41% 24 26.09% 42 24.00% 215 30.71%
+2025-12-04 15:09:38,099 - INFO - Row: D. Martin | Absentee | 149
+2025-12-04 15:09:38,099 - INFO - Row: D. Martin | Early | 24
+2025-12-04 15:09:38,099 - INFO - Row: D. Martin | Election Day | 42
+2025-12-04 15:09:38,099 - INFO - Row: D. Martin | Total | 215
+2025-12-04 15:09:38,099 - INFO - Checking line for Office Groups: Glenn P. Corrigan 47 10.85% 9 9.78% 42 24.00% 98 14.00%
+2025-12-04 15:09:38,099 - INFO - Row: Glenn P. | Absentee | 47
+2025-12-04 15:09:38,099 - INFO - Row: Glenn P. | Early | 9
+2025-12-04 15:09:38,099 - INFO - Row: Glenn P. | Election Day | 42
+2025-12-04 15:09:38,099 - INFO - Row: Glenn P. | Total | 98
+2025-12-04 15:09:38,099 - INFO - Checking line for Office Groups: Milton Hood 8 1.85% 1 1.09% 2 1.14% 11 1.57%
+2025-12-04 15:09:38,099 - INFO - Row: Milton | Absentee | 8
+2025-12-04 15:09:38,099 - INFO - Row: Milton | Early | 1
+2025-12-04 15:09:38,099 - INFO - Row: Milton | Election Day | 2
+2025-12-04 15:09:38,099 - INFO - Row: Milton | Total | 11
+2025-12-04 15:09:38,099 - INFO - Checking line for Office Groups: Cast Votes: 433 92.72% 92 92.00% 175 94.59% 700 93.09%
+2025-12-04 15:09:38,099 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,099 - INFO - Checking line for Office Groups: Under Votes: 34 7.28% 8 8.00% 10 5.41% 52 6.91%
+2025-12-04 15:09:38,099 - INFO - Checking line for Office Groups: COUNTY COMMISSIONER - DISTRICT 3, Vote For 1
+2025-12-04 15:09:38,099 - INFO - Checking line for Office Groups: R. Olen Lund 243 56.51% 70 74.47% 97 57.40% 410 59.16%
+2025-12-04 15:09:38,099 - INFO - Row: R. Olen | Absentee | 243
+2025-12-04 15:09:38,099 - INFO - Row: R. Olen | Early | 70
+2025-12-04 15:09:38,099 - INFO - Row: R. Olen | Election Day | 97
+2025-12-04 15:09:38,099 - INFO - Row: R. Olen | Total | 410
+2025-12-04 15:09:38,099 - INFO - Checking line for Office Groups: Ed Marston 187 43.49% 24 25.53% 72 42.60% 283 40.84%
+2025-12-04 15:09:38,099 - INFO - Row: Ed | Absentee | 187
+2025-12-04 15:09:38,099 - INFO - Row: Ed | Early | 24
+2025-12-04 15:09:38,099 - INFO - Row: Ed | Election Day | 72
+2025-12-04 15:09:38,099 - INFO - Row: Ed | Total | 283
+2025-12-04 15:09:38,099 - INFO - Checking line for Office Groups: Cast Votes: 430 92.08% 94 94.00% 169 91.35% 693 92.15%
+2025-12-04 15:09:38,099 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,099 - INFO - Checking line for Office Groups: Under Votes: 37 7.92% 6 6.00% 16 8.65% 59 7.85%
+2025-12-04 15:09:38,099 - INFO - Checking line for Office Groups: COUNTY ASSESSOR, Vote For 1
+2025-12-04 15:09:38,099 - INFO - Checking line for Office Groups: Gretchen Nicholoff 183 43.47% 26 28.26% 60 36.36% 269 39.68%
+2025-12-04 15:09:38,100 - INFO - Row: Gretchen | Absentee | 183
+2025-12-04 15:09:38,100 - INFO - Row: Gretchen | Early | 26
+2025-12-04 15:09:38,100 - INFO - Row: Gretchen | Election Day | 60
+2025-12-04 15:09:38,100 - INFO - Row: Gretchen | Total | 269
+2025-12-04 15:09:38,100 - INFO - Checking line for Office Groups: Debbie Griffith 238 56.53% 66 71.74% 105 63.64% 409 60.32%
+2025-12-04 15:09:38,100 - INFO - Row: Debbie | Absentee | 238
+2025-12-04 15:09:38,100 - INFO - Row: Debbie | Early | 66
+2025-12-04 15:09:38,100 - INFO - Row: Debbie | Election Day | 105
+2025-12-04 15:09:38,100 - INFO - Row: Debbie | Total | 409
+2025-12-04 15:09:38,100 - INFO - Checking line for Office Groups: Cast Votes: 421 90.15% 92 92.00% 165 89.19% 678 90.16%
+2025-12-04 15:09:38,100 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,100 - INFO - Checking line for Office Groups: Under Votes: 46 9.85% 8 8.00% 20 10.81% 74 9.84%
+2025-12-04 15:09:38,100 - INFO - Checking line for Office Groups: Shall Justice Allison H. Eid of the Colorado Supreme Court be retained in office?, Vote For 1
+2025-12-04 15:09:38,100 - INFO - Checking line for Office Groups: YES 268 71.09% 63 74.12% 98 67.59% 429 70.68%
+2025-12-04 15:09:38,100 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,100 - INFO - Row: YES | Absentee | 268
+2025-12-04 15:09:38,100 - INFO - Row: YES | Early | 63
+2025-12-04 15:09:38,100 - INFO - Row: YES | Election Day | 98
+2025-12-04 15:09:38,100 - INFO - Row: YES | Total | 429
+2025-12-04 15:09:38,100 - INFO - Checking line for Office Groups: NO 109 28.91% 22 25.88% 47 32.41% 178 29.32%
+2025-12-04 15:09:38,100 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,100 - INFO - Row: NO | Absentee | 109
+2025-12-04 15:09:38,100 - INFO - Row: NO | Early | 22
+2025-12-04 15:09:38,100 - INFO - Row: NO | Election Day | 47
+2025-12-04 15:09:38,100 - INFO - Row: NO | Total | 178
+2025-12-04 15:09:38,100 - INFO - Checking line for Office Groups: Cast Votes: 377 80.73% 85 85.00% 145 78.38% 607 80.72%
+2025-12-04 15:09:38,100 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,100 - INFO - Checking line for Office Groups: Under Votes: 90 19.27% 15 15.00% 40 21.62% 145 19.28%
+2025-12-04 15:09:38,200 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,200 - INFO - New contest: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,200 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,200 - INFO - Checking line for Office Groups: Page 3 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,200 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,200 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,200 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:38,200 - INFO - Precinct detected: 1, ballots: 752
+2025-12-04 15:09:38,200 - INFO - Checking line for Office Groups: Shall Justice Gregory J. Hobbs Jr. of the Colorado Supreme Court be retained in office?, Vote For 1
+2025-12-04 15:09:38,200 - INFO - New contest: Shall Justice Gregory J. Hobbs Jr. of the Colorado Supreme Court be retained in office?, Vote For 1
+2025-12-04 15:09:38,200 - INFO - Checking line for Office Groups: YES 249 66.76% 62 72.94% 94 67.14% 405 67.73%
+2025-12-04 15:09:38,200 - INFO - Checking line for Office Groups: NO 124 33.24% 23 27.06% 46 32.86% 193 32.27%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: Cast Votes: 373 79.87% 85 85.00% 140 75.68% 598 79.52%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: Under Votes: 94 20.13% 15 15.00% 45 24.32% 154 20.48%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: Shall Judge Steven L. Bernard of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,201 - INFO - New contest: Shall Judge Steven L. Bernard of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: YES 253 68.38% 61 73.49% 99 68.28% 413 69.06%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: NO 117 31.62% 22 26.51% 46 31.72% 185 30.94%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: Cast Votes: 370 79.23% 83 83.00% 145 78.38% 598 79.52%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: Under Votes: 97 20.77% 17 17.00% 40 21.62% 154 20.48%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: Shall Judge David M. Furman of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,201 - INFO - New contest: Shall Judge David M. Furman of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: YES 253 68.75% 61 72.62% 92 64.34% 406 68.24%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: NO 115 31.25% 23 27.38% 51 35.66% 189 31.76%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: Cast Votes: 368 78.80% 84 84.00% 143 77.30% 595 79.12%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: Under Votes: 99 21.20% 16 16.00% 42 22.70% 157 20.88%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: Shall Judge Robert D. Hawthorne of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,201 - INFO - New contest: Shall Judge Robert D. Hawthorne of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: YES 234 64.11% 59 70.24% 101 71.13% 394 66.67%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: NO 131 35.89% 25 29.76% 41 28.87% 197 33.33%
+2025-12-04 15:09:38,201 - INFO - Checking line for Office Groups: Cast Votes: 365 78.16% 84 84.00% 142 76.76% 591 78.59%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: Under Votes: 102 21.84% 16 16.00% 43 23.24% 161 21.41%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: Shall Judge Jerry N. Jones of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,202 - INFO - New contest: Shall Judge Jerry N. Jones of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: YES 248 68.51% 60 71.43% 97 69.29% 405 69.11%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: NO 114 31.49% 24 28.57% 43 30.71% 181 30.89%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: Cast Votes: 362 77.52% 84 84.00% 140 75.68% 586 77.93%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: Under Votes: 105 22.48% 16 16.00% 45 24.32% 166 22.07%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: Shall Judge Gilbert M. Roman of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,202 - INFO - New contest: Shall Judge Gilbert M. Roman of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: YES 235 65.10% 57 69.51% 92 65.25% 384 65.75%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: NO 126 34.90% 25 30.49% 49 34.75% 200 34.25%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: Cast Votes: 361 77.30% 82 82.00% 141 76.22% 584 77.66%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: Over Votes: 2 0.43% 0 0.00% 0 0.00% 2 0.27%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: Under Votes: 104 22.27% 18 18.00% 44 23.78% 166 22.07%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: Page 3 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,202 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,203 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:38,203 - INFO - Checking line for Office Groups: Shall Justice Gregory J. Hobbs Jr. of the Colorado Supreme Court be retained in office?, Vote For 1
+2025-12-04 15:09:38,203 - INFO - Checking line for Office Groups: YES 249 66.76% 62 72.94% 94 67.14% 405 67.73%
+2025-12-04 15:09:38,203 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,203 - INFO - Row: YES | Absentee | 249
+2025-12-04 15:09:38,203 - INFO - Row: YES | Early | 62
+2025-12-04 15:09:38,203 - INFO - Row: YES | Election Day | 94
+2025-12-04 15:09:38,203 - INFO - Row: YES | Total | 405
+2025-12-04 15:09:38,203 - INFO - Checking line for Office Groups: NO 124 33.24% 23 27.06% 46 32.86% 193 32.27%
+2025-12-04 15:09:38,203 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,203 - INFO - Row: NO | Absentee | 124
+2025-12-04 15:09:38,203 - INFO - Row: NO | Early | 23
+2025-12-04 15:09:38,203 - INFO - Row: NO | Election Day | 46
+2025-12-04 15:09:38,203 - INFO - Row: NO | Total | 193
+2025-12-04 15:09:38,203 - INFO - Checking line for Office Groups: Cast Votes: 373 79.87% 85 85.00% 140 75.68% 598 79.52%
+2025-12-04 15:09:38,203 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,203 - INFO - Checking line for Office Groups: Under Votes: 94 20.13% 15 15.00% 45 24.32% 154 20.48%
+2025-12-04 15:09:38,203 - INFO - Checking line for Office Groups: Shall Judge Steven L. Bernard of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,203 - INFO - Checking line for Office Groups: YES 253 68.38% 61 73.49% 99 68.28% 413 69.06%
+2025-12-04 15:09:38,203 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,203 - INFO - Row: YES | Absentee | 253
+2025-12-04 15:09:38,203 - INFO - Row: YES | Early | 61
+2025-12-04 15:09:38,203 - INFO - Row: YES | Election Day | 99
+2025-12-04 15:09:38,203 - INFO - Row: YES | Total | 413
+2025-12-04 15:09:38,203 - INFO - Checking line for Office Groups: NO 117 31.62% 22 26.51% 46 31.72% 185 30.94%
+2025-12-04 15:09:38,203 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,203 - INFO - Row: NO | Absentee | 117
+2025-12-04 15:09:38,203 - INFO - Row: NO | Early | 22
+2025-12-04 15:09:38,203 - INFO - Row: NO | Election Day | 46
+2025-12-04 15:09:38,203 - INFO - Row: NO | Total | 185
+2025-12-04 15:09:38,203 - INFO - Checking line for Office Groups: Cast Votes: 370 79.23% 83 83.00% 145 78.38% 598 79.52%
+2025-12-04 15:09:38,203 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,204 - INFO - Checking line for Office Groups: Under Votes: 97 20.77% 17 17.00% 40 21.62% 154 20.48%
+2025-12-04 15:09:38,204 - INFO - Checking line for Office Groups: Shall Judge David M. Furman of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,204 - INFO - Checking line for Office Groups: YES 253 68.75% 61 72.62% 92 64.34% 406 68.24%
+2025-12-04 15:09:38,204 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,204 - INFO - Row: YES | Absentee | 253
+2025-12-04 15:09:38,204 - INFO - Row: YES | Early | 61
+2025-12-04 15:09:38,204 - INFO - Row: YES | Election Day | 92
+2025-12-04 15:09:38,204 - INFO - Row: YES | Total | 406
+2025-12-04 15:09:38,204 - INFO - Checking line for Office Groups: NO 115 31.25% 23 27.38% 51 35.66% 189 31.76%
+2025-12-04 15:09:38,204 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,204 - INFO - Row: NO | Absentee | 115
+2025-12-04 15:09:38,204 - INFO - Row: NO | Early | 23
+2025-12-04 15:09:38,204 - INFO - Row: NO | Election Day | 51
+2025-12-04 15:09:38,204 - INFO - Row: NO | Total | 189
+2025-12-04 15:09:38,204 - INFO - Checking line for Office Groups: Cast Votes: 368 78.80% 84 84.00% 143 77.30% 595 79.12%
+2025-12-04 15:09:38,204 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,204 - INFO - Checking line for Office Groups: Under Votes: 99 21.20% 16 16.00% 42 22.70% 157 20.88%
+2025-12-04 15:09:38,204 - INFO - Checking line for Office Groups: Shall Judge Robert D. Hawthorne of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,204 - INFO - Checking line for Office Groups: YES 234 64.11% 59 70.24% 101 71.13% 394 66.67%
+2025-12-04 15:09:38,204 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,204 - INFO - Row: YES | Absentee | 234
+2025-12-04 15:09:38,204 - INFO - Row: YES | Early | 59
+2025-12-04 15:09:38,204 - INFO - Row: YES | Election Day | 101
+2025-12-04 15:09:38,204 - INFO - Row: YES | Total | 394
+2025-12-04 15:09:38,204 - INFO - Checking line for Office Groups: NO 131 35.89% 25 29.76% 41 28.87% 197 33.33%
+2025-12-04 15:09:38,204 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,204 - INFO - Row: NO | Absentee | 131
+2025-12-04 15:09:38,204 - INFO - Row: NO | Early | 25
+2025-12-04 15:09:38,204 - INFO - Row: NO | Election Day | 41
+2025-12-04 15:09:38,204 - INFO - Row: NO | Total | 197
+2025-12-04 15:09:38,204 - INFO - Checking line for Office Groups: Cast Votes: 365 78.16% 84 84.00% 142 76.76% 591 78.59%
+2025-12-04 15:09:38,204 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,204 - INFO - Checking line for Office Groups: Under Votes: 102 21.84% 16 16.00% 43 23.24% 161 21.41%
+2025-12-04 15:09:38,205 - INFO - Checking line for Office Groups: Shall Judge Jerry N. Jones of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,205 - INFO - Checking line for Office Groups: YES 248 68.51% 60 71.43% 97 69.29% 405 69.11%
+2025-12-04 15:09:38,205 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,205 - INFO - Row: YES | Absentee | 248
+2025-12-04 15:09:38,205 - INFO - Row: YES | Early | 60
+2025-12-04 15:09:38,205 - INFO - Row: YES | Election Day | 97
+2025-12-04 15:09:38,205 - INFO - Row: YES | Total | 405
+2025-12-04 15:09:38,205 - INFO - Checking line for Office Groups: NO 114 31.49% 24 28.57% 43 30.71% 181 30.89%
+2025-12-04 15:09:38,205 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,205 - INFO - Row: NO | Absentee | 114
+2025-12-04 15:09:38,205 - INFO - Row: NO | Early | 24
+2025-12-04 15:09:38,205 - INFO - Row: NO | Election Day | 43
+2025-12-04 15:09:38,205 - INFO - Row: NO | Total | 181
+2025-12-04 15:09:38,205 - INFO - Checking line for Office Groups: Cast Votes: 362 77.52% 84 84.00% 140 75.68% 586 77.93%
+2025-12-04 15:09:38,205 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,205 - INFO - Checking line for Office Groups: Under Votes: 105 22.48% 16 16.00% 45 24.32% 166 22.07%
+2025-12-04 15:09:38,205 - INFO - Checking line for Office Groups: Shall Judge Gilbert M. Roman of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,205 - INFO - Checking line for Office Groups: YES 235 65.10% 57 69.51% 92 65.25% 384 65.75%
+2025-12-04 15:09:38,205 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,205 - INFO - Row: YES | Absentee | 235
+2025-12-04 15:09:38,205 - INFO - Row: YES | Early | 57
+2025-12-04 15:09:38,205 - INFO - Row: YES | Election Day | 92
+2025-12-04 15:09:38,205 - INFO - Row: YES | Total | 384
+2025-12-04 15:09:38,205 - INFO - Checking line for Office Groups: NO 126 34.90% 25 30.49% 49 34.75% 200 34.25%
+2025-12-04 15:09:38,205 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,205 - INFO - Row: NO | Absentee | 126
+2025-12-04 15:09:38,205 - INFO - Row: NO | Early | 25
+2025-12-04 15:09:38,205 - INFO - Row: NO | Election Day | 49
+2025-12-04 15:09:38,205 - INFO - Row: NO | Total | 200
+2025-12-04 15:09:38,205 - INFO - Checking line for Office Groups: Cast Votes: 361 77.30% 82 82.00% 141 76.22% 584 77.66%
+2025-12-04 15:09:38,205 - INFO - Checking line for Office Groups: Over Votes: 2 0.43% 0 0.00% 0 0.00% 2 0.27%
+2025-12-04 15:09:38,205 - INFO - Checking line for Office Groups: Under Votes: 104 22.27% 18 18.00% 44 23.78% 166 22.07%
+2025-12-04 15:09:38,301 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,301 - INFO - New contest: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,301 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,301 - INFO - Checking line for Office Groups: Page 4 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,301 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,301 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:38,302 - INFO - Precinct detected: 1, ballots: 752
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: Shall Judge Diana L. Terry of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,302 - INFO - New contest: Shall Judge Diana L. Terry of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: YES 252 67.74% 57 70.37% 93 65.03% 402 67.45%
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: NO 120 32.26% 24 29.63% 50 34.97% 194 32.55%
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: Cast Votes: 372 79.66% 81 81.00% 143 77.30% 596 79.26%
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: Under Votes: 95 20.34% 19 19.00% 42 22.70% 156 20.74%
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: Shall Judge Charles R. Greenacre of the 7th Judicial District be retained in office?, Vote For 1
+2025-12-04 15:09:38,302 - INFO - New contest: Shall Judge Charles R. Greenacre of the 7th Judicial District be retained in office?, Vote For 1
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: YES 268 71.66% 62 72.94% 101 66.45% 431 70.54%
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: NO 106 28.34% 23 27.06% 51 33.55% 180 29.46%
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: Cast Votes: 374 80.09% 85 85.00% 152 82.16% 611 81.25%
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: Under Votes: 93 19.91% 15 15.00% 33 17.84% 141 18.75%
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: Shall Judge J. Steven Patrick of the 7th Judicial District be retained in office?, Vote For 1
+2025-12-04 15:09:38,302 - INFO - New contest: Shall Judge J. Steven Patrick of the 7th Judicial District be retained in office?, Vote For 1
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: YES 257 70.99% 57 68.67% 97 67.36% 411 69.78%
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: NO 105 29.01% 26 31.33% 47 32.64% 178 30.22%
+2025-12-04 15:09:38,302 - INFO - Checking line for Office Groups: Cast Votes: 362 77.52% 83 83.00% 144 77.84% 589 78.32%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: Under Votes: 105 22.48% 17 17.00% 41 22.16% 163 21.68%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: Shall Judge James Schum of the 7th Judicial District be retained in office?, Vote For 1
+2025-12-04 15:09:38,303 - INFO - New contest: Shall Judge James Schum of the 7th Judicial District be retained in office?, Vote For 1
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: YES 241 66.03% 61 71.76% 102 72.34% 404 68.36%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: NO 124 33.97% 24 28.24% 39 27.66% 187 31.64%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: Cast Votes: 365 78.16% 85 85.00% 141 76.22% 591 78.59%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: Under Votes: 102 21.84% 15 15.00% 44 23.78% 161 21.41%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: Shall Judge Sandra Miller of the Delta County Court be retained in office?, Vote For 1
+2025-12-04 15:09:38,303 - INFO - New contest: Shall Judge Sandra Miller of the Delta County Court be retained in office?, Vote For 1
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: YES 290 74.94% 67 76.14% 121 75.63% 478 75.28%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: NO 97 25.06% 21 23.86% 39 24.38% 157 24.72%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: Cast Votes: 387 82.87% 88 88.00% 160 86.49% 635 84.44%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: Under Votes: 80 17.13% 12 12.00% 25 13.51% 117 15.56%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: AMENDMENT 46, Vote For 1
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: YES 194 46.19% 36 39.13% 75 44.64% 305 44.85%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: NO 226 53.81% 56 60.87% 93 55.36% 375 55.15%
+2025-12-04 15:09:38,303 - INFO - Checking line for Office Groups: Cast Votes: 420 89.94% 92 92.00% 168 90.81% 680 90.43%
+2025-12-04 15:09:38,304 - INFO - Checking line for Office Groups: Over Votes: 1 0.21% 0 0.00% 0 0.00% 1 0.13%
+2025-12-04 15:09:38,304 - INFO - Checking line for Office Groups: Under Votes: 46 9.85% 8 8.00% 17 9.19% 71 9.44%
+2025-12-04 15:09:38,304 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,304 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,304 - INFO - Checking line for Office Groups: Page 4 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,304 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,304 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,304 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:38,304 - INFO - Checking line for Office Groups: Shall Judge Diana L. Terry of the Colorado Court of Appeals be retained in office?, Vote For 1
+2025-12-04 15:09:38,304 - INFO - Checking line for Office Groups: YES 252 67.74% 57 70.37% 93 65.03% 402 67.45%
+2025-12-04 15:09:38,304 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,304 - INFO - Row: YES | Absentee | 252
+2025-12-04 15:09:38,304 - INFO - Row: YES | Early | 57
+2025-12-04 15:09:38,304 - INFO - Row: YES | Election Day | 93
+2025-12-04 15:09:38,304 - INFO - Row: YES | Total | 402
+2025-12-04 15:09:38,304 - INFO - Checking line for Office Groups: NO 120 32.26% 24 29.63% 50 34.97% 194 32.55%
+2025-12-04 15:09:38,304 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,304 - INFO - Row: NO | Absentee | 120
+2025-12-04 15:09:38,304 - INFO - Row: NO | Early | 24
+2025-12-04 15:09:38,304 - INFO - Row: NO | Election Day | 50
+2025-12-04 15:09:38,305 - INFO - Row: NO | Total | 194
+2025-12-04 15:09:38,305 - INFO - Checking line for Office Groups: Cast Votes: 372 79.66% 81 81.00% 143 77.30% 596 79.26%
+2025-12-04 15:09:38,305 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,305 - INFO - Checking line for Office Groups: Under Votes: 95 20.34% 19 19.00% 42 22.70% 156 20.74%
+2025-12-04 15:09:38,305 - INFO - Checking line for Office Groups: Shall Judge Charles R. Greenacre of the 7th Judicial District be retained in office?, Vote For 1
+2025-12-04 15:09:38,305 - INFO - Checking line for Office Groups: YES 268 71.66% 62 72.94% 101 66.45% 431 70.54%
+2025-12-04 15:09:38,305 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,305 - INFO - Row: YES | Absentee | 268
+2025-12-04 15:09:38,305 - INFO - Row: YES | Early | 62
+2025-12-04 15:09:38,305 - INFO - Row: YES | Election Day | 101
+2025-12-04 15:09:38,305 - INFO - Row: YES | Total | 431
+2025-12-04 15:09:38,305 - INFO - Checking line for Office Groups: NO 106 28.34% 23 27.06% 51 33.55% 180 29.46%
+2025-12-04 15:09:38,305 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,305 - INFO - Row: NO | Absentee | 106
+2025-12-04 15:09:38,305 - INFO - Row: NO | Early | 23
+2025-12-04 15:09:38,305 - INFO - Row: NO | Election Day | 51
+2025-12-04 15:09:38,305 - INFO - Row: NO | Total | 180
+2025-12-04 15:09:38,305 - INFO - Checking line for Office Groups: Cast Votes: 374 80.09% 85 85.00% 152 82.16% 611 81.25%
+2025-12-04 15:09:38,305 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,305 - INFO - Checking line for Office Groups: Under Votes: 93 19.91% 15 15.00% 33 17.84% 141 18.75%
+2025-12-04 15:09:38,305 - INFO - Checking line for Office Groups: Shall Judge J. Steven Patrick of the 7th Judicial District be retained in office?, Vote For 1
+2025-12-04 15:09:38,305 - INFO - Checking line for Office Groups: YES 257 70.99% 57 68.67% 97 67.36% 411 69.78%
+2025-12-04 15:09:38,305 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,305 - INFO - Row: YES | Absentee | 257
+2025-12-04 15:09:38,305 - INFO - Row: YES | Early | 57
+2025-12-04 15:09:38,305 - INFO - Row: YES | Election Day | 97
+2025-12-04 15:09:38,305 - INFO - Row: YES | Total | 411
+2025-12-04 15:09:38,305 - INFO - Checking line for Office Groups: NO 105 29.01% 26 31.33% 47 32.64% 178 30.22%
+2025-12-04 15:09:38,305 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,305 - INFO - Row: NO | Absentee | 105
+2025-12-04 15:09:38,305 - INFO - Row: NO | Early | 26
+2025-12-04 15:09:38,305 - INFO - Row: NO | Election Day | 47
+2025-12-04 15:09:38,305 - INFO - Row: NO | Total | 178
+2025-12-04 15:09:38,306 - INFO - Checking line for Office Groups: Cast Votes: 362 77.52% 83 83.00% 144 77.84% 589 78.32%
+2025-12-04 15:09:38,306 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,306 - INFO - Checking line for Office Groups: Under Votes: 105 22.48% 17 17.00% 41 22.16% 163 21.68%
+2025-12-04 15:09:38,306 - INFO - Checking line for Office Groups: Shall Judge James Schum of the 7th Judicial District be retained in office?, Vote For 1
+2025-12-04 15:09:38,306 - INFO - Checking line for Office Groups: YES 241 66.03% 61 71.76% 102 72.34% 404 68.36%
+2025-12-04 15:09:38,306 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,306 - INFO - Row: YES | Absentee | 241
+2025-12-04 15:09:38,306 - INFO - Row: YES | Early | 61
+2025-12-04 15:09:38,306 - INFO - Row: YES | Election Day | 102
+2025-12-04 15:09:38,306 - INFO - Row: YES | Total | 404
+2025-12-04 15:09:38,306 - INFO - Checking line for Office Groups: NO 124 33.97% 24 28.24% 39 27.66% 187 31.64%
+2025-12-04 15:09:38,306 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,306 - INFO - Row: NO | Absentee | 124
+2025-12-04 15:09:38,306 - INFO - Row: NO | Early | 24
+2025-12-04 15:09:38,306 - INFO - Row: NO | Election Day | 39
+2025-12-04 15:09:38,306 - INFO - Row: NO | Total | 187
+2025-12-04 15:09:38,306 - INFO - Checking line for Office Groups: Cast Votes: 365 78.16% 85 85.00% 141 76.22% 591 78.59%
+2025-12-04 15:09:38,306 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,306 - INFO - Checking line for Office Groups: Under Votes: 102 21.84% 15 15.00% 44 23.78% 161 21.41%
+2025-12-04 15:09:38,306 - INFO - Checking line for Office Groups: Shall Judge Sandra Miller of the Delta County Court be retained in office?, Vote For 1
+2025-12-04 15:09:38,306 - INFO - Checking line for Office Groups: YES 290 74.94% 67 76.14% 121 75.63% 478 75.28%
+2025-12-04 15:09:38,306 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,306 - INFO - Row: YES | Absentee | 290
+2025-12-04 15:09:38,306 - INFO - Row: YES | Early | 67
+2025-12-04 15:09:38,306 - INFO - Row: YES | Election Day | 121
+2025-12-04 15:09:38,306 - INFO - Row: YES | Total | 478
+2025-12-04 15:09:38,306 - INFO - Checking line for Office Groups: NO 97 25.06% 21 23.86% 39 24.38% 157 24.72%
+2025-12-04 15:09:38,306 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,306 - INFO - Row: NO | Absentee | 97
+2025-12-04 15:09:38,306 - INFO - Row: NO | Early | 21
+2025-12-04 15:09:38,306 - INFO - Row: NO | Election Day | 39
+2025-12-04 15:09:38,306 - INFO - Row: NO | Total | 157
+2025-12-04 15:09:38,306 - INFO - Checking line for Office Groups: Cast Votes: 387 82.87% 88 88.00% 160 86.49% 635 84.44%
+2025-12-04 15:09:38,307 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,307 - INFO - Checking line for Office Groups: Under Votes: 80 17.13% 12 12.00% 25 13.51% 117 15.56%
+2025-12-04 15:09:38,307 - INFO - Checking line for Office Groups: AMENDMENT 46, Vote For 1
+2025-12-04 15:09:38,307 - INFO - Checking line for Office Groups: YES 194 46.19% 36 39.13% 75 44.64% 305 44.85%
+2025-12-04 15:09:38,307 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,307 - INFO - Row: YES | Absentee | 194
+2025-12-04 15:09:38,307 - INFO - Row: YES | Early | 36
+2025-12-04 15:09:38,307 - INFO - Row: YES | Election Day | 75
+2025-12-04 15:09:38,307 - INFO - Row: YES | Total | 305
+2025-12-04 15:09:38,307 - INFO - Checking line for Office Groups: NO 226 53.81% 56 60.87% 93 55.36% 375 55.15%
+2025-12-04 15:09:38,307 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,307 - INFO - Row: NO | Absentee | 226
+2025-12-04 15:09:38,307 - INFO - Row: NO | Early | 56
+2025-12-04 15:09:38,307 - INFO - Row: NO | Election Day | 93
+2025-12-04 15:09:38,307 - INFO - Row: NO | Total | 375
+2025-12-04 15:09:38,307 - INFO - Checking line for Office Groups: Cast Votes: 420 89.94% 92 92.00% 168 90.81% 680 90.43%
+2025-12-04 15:09:38,307 - INFO - Checking line for Office Groups: Over Votes: 1 0.21% 0 0.00% 0 0.00% 1 0.13%
+2025-12-04 15:09:38,307 - INFO - Checking line for Office Groups: Under Votes: 46 9.85% 8 8.00% 17 9.19% 71 9.44%
+2025-12-04 15:09:38,436 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,436 - INFO - New contest: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,436 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,436 - INFO - Checking line for Office Groups: Page 5 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,436 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,436 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:38,437 - INFO - Precinct detected: 1, ballots: 752
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: AMENDMENT 47, Vote For 1
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: YES 171 39.31% 47 50.54% 73 43.20% 291 41.75%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: NO 264 60.69% 46 49.46% 96 56.80% 406 58.25%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: Cast Votes: 435 93.15% 93 93.00% 169 91.35% 697 92.69%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: Under Votes: 32 6.85% 7 7.00% 16 8.65% 55 7.31%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: AMENDMENT 48, Vote For 1
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: YES 189 43.55% 49 51.58% 76 45.51% 314 45.11%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: NO 245 56.45% 46 48.42% 91 54.49% 382 54.89%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: Cast Votes: 434 92.93% 95 95.00% 167 90.27% 696 92.55%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: Under Votes: 33 7.07% 5 5.00% 18 9.73% 56 7.45%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: AMENDMENT 49, Vote For 1
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: YES 171 39.77% 39 42.86% 58 34.94% 268 39.01%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: NO 259 60.23% 52 57.14% 108 65.06% 419 60.99%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: Cast Votes: 430 92.08% 91 91.00% 166 89.73% 687 91.36%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: Under Votes: 37 7.92% 9 9.00% 19 10.27% 65 8.64%
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: AMENDMENT 50, Vote For 1
+2025-12-04 15:09:38,437 - INFO - Checking line for Office Groups: YES 239 54.94% 48 51.61% 84 49.70% 371 53.23%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: NO 196 45.06% 45 48.39% 85 50.30% 326 46.77%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: Cast Votes: 435 93.15% 93 93.00% 169 91.35% 697 92.69%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: Under Votes: 32 6.85% 7 7.00% 16 8.65% 55 7.31%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: AMENDMENT 51, Vote For 1
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: YES 116 26.36% 23 24.73% 43 25.75% 182 26.00%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: NO 324 73.64% 70 75.27% 124 74.25% 518 74.00%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: Cast Votes: 440 94.22% 93 93.00% 167 90.27% 700 93.09%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: Under Votes: 27 5.78% 7 7.00% 18 9.73% 52 6.91%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: AMENDMENT 52, Vote For 1
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: YES 161 37.27% 27 29.67% 61 37.20% 249 36.24%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: NO 271 62.73% 64 70.33% 103 62.80% 438 63.76%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: Cast Votes: 432 92.51% 91 91.00% 164 88.65% 687 91.36%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: Under Votes: 35 7.49% 9 9.00% 21 11.35% 65 8.64%
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: Page 5 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,438 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: AMENDMENT 47, Vote For 1
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: YES 171 39.31% 47 50.54% 73 43.20% 291 41.75%
+2025-12-04 15:09:38,439 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,439 - INFO - Row: YES | Absentee | 171
+2025-12-04 15:09:38,439 - INFO - Row: YES | Early | 47
+2025-12-04 15:09:38,439 - INFO - Row: YES | Election Day | 73
+2025-12-04 15:09:38,439 - INFO - Row: YES | Total | 291
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: NO 264 60.69% 46 49.46% 96 56.80% 406 58.25%
+2025-12-04 15:09:38,439 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,439 - INFO - Row: NO | Absentee | 264
+2025-12-04 15:09:38,439 - INFO - Row: NO | Early | 46
+2025-12-04 15:09:38,439 - INFO - Row: NO | Election Day | 96
+2025-12-04 15:09:38,439 - INFO - Row: NO | Total | 406
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: Cast Votes: 435 93.15% 93 93.00% 169 91.35% 697 92.69%
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: Under Votes: 32 6.85% 7 7.00% 16 8.65% 55 7.31%
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: AMENDMENT 48, Vote For 1
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: YES 189 43.55% 49 51.58% 76 45.51% 314 45.11%
+2025-12-04 15:09:38,439 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,439 - INFO - Row: YES | Absentee | 189
+2025-12-04 15:09:38,439 - INFO - Row: YES | Early | 49
+2025-12-04 15:09:38,439 - INFO - Row: YES | Election Day | 76
+2025-12-04 15:09:38,439 - INFO - Row: YES | Total | 314
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: NO 245 56.45% 46 48.42% 91 54.49% 382 54.89%
+2025-12-04 15:09:38,439 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,439 - INFO - Row: NO | Absentee | 245
+2025-12-04 15:09:38,439 - INFO - Row: NO | Early | 46
+2025-12-04 15:09:38,439 - INFO - Row: NO | Election Day | 91
+2025-12-04 15:09:38,439 - INFO - Row: NO | Total | 382
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: Cast Votes: 434 92.93% 95 95.00% 167 90.27% 696 92.55%
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,439 - INFO - Checking line for Office Groups: Under Votes: 33 7.07% 5 5.00% 18 9.73% 56 7.45%
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: AMENDMENT 49, Vote For 1
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: YES 171 39.77% 39 42.86% 58 34.94% 268 39.01%
+2025-12-04 15:09:38,440 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,440 - INFO - Row: YES | Absentee | 171
+2025-12-04 15:09:38,440 - INFO - Row: YES | Early | 39
+2025-12-04 15:09:38,440 - INFO - Row: YES | Election Day | 58
+2025-12-04 15:09:38,440 - INFO - Row: YES | Total | 268
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: NO 259 60.23% 52 57.14% 108 65.06% 419 60.99%
+2025-12-04 15:09:38,440 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,440 - INFO - Row: NO | Absentee | 259
+2025-12-04 15:09:38,440 - INFO - Row: NO | Early | 52
+2025-12-04 15:09:38,440 - INFO - Row: NO | Election Day | 108
+2025-12-04 15:09:38,440 - INFO - Row: NO | Total | 419
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: Cast Votes: 430 92.08% 91 91.00% 166 89.73% 687 91.36%
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: Under Votes: 37 7.92% 9 9.00% 19 10.27% 65 8.64%
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: AMENDMENT 50, Vote For 1
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: YES 239 54.94% 48 51.61% 84 49.70% 371 53.23%
+2025-12-04 15:09:38,440 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,440 - INFO - Row: YES | Absentee | 239
+2025-12-04 15:09:38,440 - INFO - Row: YES | Early | 48
+2025-12-04 15:09:38,440 - INFO - Row: YES | Election Day | 84
+2025-12-04 15:09:38,440 - INFO - Row: YES | Total | 371
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: NO 196 45.06% 45 48.39% 85 50.30% 326 46.77%
+2025-12-04 15:09:38,440 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,440 - INFO - Row: NO | Absentee | 196
+2025-12-04 15:09:38,440 - INFO - Row: NO | Early | 45
+2025-12-04 15:09:38,440 - INFO - Row: NO | Election Day | 85
+2025-12-04 15:09:38,440 - INFO - Row: NO | Total | 326
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: Cast Votes: 435 93.15% 93 93.00% 169 91.35% 697 92.69%
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: Under Votes: 32 6.85% 7 7.00% 16 8.65% 55 7.31%
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: AMENDMENT 51, Vote For 1
+2025-12-04 15:09:38,440 - INFO - Checking line for Office Groups: YES 116 26.36% 23 24.73% 43 25.75% 182 26.00%
+2025-12-04 15:09:38,440 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,440 - INFO - Row: YES | Absentee | 116
+2025-12-04 15:09:38,441 - INFO - Row: YES | Early | 23
+2025-12-04 15:09:38,441 - INFO - Row: YES | Election Day | 43
+2025-12-04 15:09:38,441 - INFO - Row: YES | Total | 182
+2025-12-04 15:09:38,441 - INFO - Checking line for Office Groups: NO 324 73.64% 70 75.27% 124 74.25% 518 74.00%
+2025-12-04 15:09:38,441 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,441 - INFO - Row: NO | Absentee | 324
+2025-12-04 15:09:38,441 - INFO - Row: NO | Early | 70
+2025-12-04 15:09:38,441 - INFO - Row: NO | Election Day | 124
+2025-12-04 15:09:38,441 - INFO - Row: NO | Total | 518
+2025-12-04 15:09:38,441 - INFO - Checking line for Office Groups: Cast Votes: 440 94.22% 93 93.00% 167 90.27% 700 93.09%
+2025-12-04 15:09:38,441 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,441 - INFO - Checking line for Office Groups: Under Votes: 27 5.78% 7 7.00% 18 9.73% 52 6.91%
+2025-12-04 15:09:38,441 - INFO - Checking line for Office Groups: AMENDMENT 52, Vote For 1
+2025-12-04 15:09:38,441 - INFO - Checking line for Office Groups: YES 161 37.27% 27 29.67% 61 37.20% 249 36.24%
+2025-12-04 15:09:38,441 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,441 - INFO - Row: YES | Absentee | 161
+2025-12-04 15:09:38,441 - INFO - Row: YES | Early | 27
+2025-12-04 15:09:38,441 - INFO - Row: YES | Election Day | 61
+2025-12-04 15:09:38,441 - INFO - Row: YES | Total | 249
+2025-12-04 15:09:38,441 - INFO - Checking line for Office Groups: NO 271 62.73% 64 70.33% 103 62.80% 438 63.76%
+2025-12-04 15:09:38,441 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,441 - INFO - Row: NO | Absentee | 271
+2025-12-04 15:09:38,441 - INFO - Row: NO | Early | 64
+2025-12-04 15:09:38,441 - INFO - Row: NO | Election Day | 103
+2025-12-04 15:09:38,441 - INFO - Row: NO | Total | 438
+2025-12-04 15:09:38,441 - INFO - Checking line for Office Groups: Cast Votes: 432 92.51% 91 91.00% 164 88.65% 687 91.36%
+2025-12-04 15:09:38,441 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,441 - INFO - Checking line for Office Groups: Under Votes: 35 7.49% 9 9.00% 21 11.35% 65 8.64%
+2025-12-04 15:09:38,529 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,529 - INFO - New contest: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,529 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,529 - INFO - Checking line for Office Groups: Page 6 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,529 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,529 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,529 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:38,529 - INFO - Precinct detected: 1, ballots: 752
+2025-12-04 15:09:38,529 - INFO - Checking line for Office Groups: AMENDMENT 54, Vote For 1
+2025-12-04 15:09:38,529 - INFO - Checking line for Office Groups: YES 239 55.97% 42 46.15% 73 44.24% 354 51.83%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: NO 188 44.03% 49 53.85% 92 55.76% 329 48.17%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: Cast Votes: 427 91.43% 91 91.00% 165 89.19% 683 90.82%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: Under Votes: 40 8.57% 9 9.00% 20 10.81% 69 9.18%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: AMENDMENT 58, Vote For 1
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: YES 111 25.00% 24 26.97% 51 30.72% 186 26.61%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: NO 333 75.00% 65 73.03% 115 69.28% 513 73.39%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: Cast Votes: 444 95.07% 89 89.00% 166 89.73% 699 92.95%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: Under Votes: 23 4.93% 11 11.00% 19 10.27% 53 7.05%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: AMENDMENT 59, Vote For 1
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: YES 156 36.36% 26 28.57% 77 46.95% 259 37.87%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: NO 273 63.64% 65 71.43% 87 53.05% 425 62.13%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: Cast Votes: 429 91.86% 91 91.00% 164 88.65% 684 90.96%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: Under Votes: 38 8.14% 9 9.00% 21 11.35% 68 9.04%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: REFERENDUM L, Vote For 1
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: YES 163 38.35% 37 41.57% 67 41.61% 267 39.56%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: NO 262 61.65% 52 58.43% 94 58.39% 408 60.44%
+2025-12-04 15:09:38,530 - INFO - Checking line for Office Groups: Cast Votes: 425 91.01% 89 89.00% 161 87.03% 675 89.76%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: Under Votes: 42 8.99% 11 11.00% 24 12.97% 77 10.24%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: REFERENDUM M, Vote For 1
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: YES 209 50.61% 41 46.59% 70 45.75% 320 48.93%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: NO 204 49.39% 47 53.41% 83 54.25% 334 51.07%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: Cast Votes: 413 88.44% 88 88.00% 153 82.70% 654 86.97%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: Under Votes: 54 11.56% 12 12.00% 32 17.30% 98 13.03%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: REFERENDUM N, Vote For 1
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: YES 224 54.50% 42 47.19% 79 51.30% 345 52.75%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: NO 187 45.50% 47 52.81% 75 48.70% 309 47.25%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: Cast Votes: 411 88.01% 89 89.00% 154 83.24% 654 86.97%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: Under Votes: 56 11.99% 11 11.00% 31 16.76% 98 13.03%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: Page 6 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,531 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: AMENDMENT 54, Vote For 1
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: YES 239 55.97% 42 46.15% 73 44.24% 354 51.83%
+2025-12-04 15:09:38,532 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,532 - INFO - Row: YES | Absentee | 239
+2025-12-04 15:09:38,532 - INFO - Row: YES | Early | 42
+2025-12-04 15:09:38,532 - INFO - Row: YES | Election Day | 73
+2025-12-04 15:09:38,532 - INFO - Row: YES | Total | 354
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: NO 188 44.03% 49 53.85% 92 55.76% 329 48.17%
+2025-12-04 15:09:38,532 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,532 - INFO - Row: NO | Absentee | 188
+2025-12-04 15:09:38,532 - INFO - Row: NO | Early | 49
+2025-12-04 15:09:38,532 - INFO - Row: NO | Election Day | 92
+2025-12-04 15:09:38,532 - INFO - Row: NO | Total | 329
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: Cast Votes: 427 91.43% 91 91.00% 165 89.19% 683 90.82%
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: Under Votes: 40 8.57% 9 9.00% 20 10.81% 69 9.18%
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: AMENDMENT 58, Vote For 1
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: YES 111 25.00% 24 26.97% 51 30.72% 186 26.61%
+2025-12-04 15:09:38,532 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,532 - INFO - Row: YES | Absentee | 111
+2025-12-04 15:09:38,532 - INFO - Row: YES | Early | 24
+2025-12-04 15:09:38,532 - INFO - Row: YES | Election Day | 51
+2025-12-04 15:09:38,532 - INFO - Row: YES | Total | 186
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: NO 333 75.00% 65 73.03% 115 69.28% 513 73.39%
+2025-12-04 15:09:38,532 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,532 - INFO - Row: NO | Absentee | 333
+2025-12-04 15:09:38,532 - INFO - Row: NO | Early | 65
+2025-12-04 15:09:38,532 - INFO - Row: NO | Election Day | 115
+2025-12-04 15:09:38,532 - INFO - Row: NO | Total | 513
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: Cast Votes: 444 95.07% 89 89.00% 166 89.73% 699 92.95%
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: Under Votes: 23 4.93% 11 11.00% 19 10.27% 53 7.05%
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: AMENDMENT 59, Vote For 1
+2025-12-04 15:09:38,532 - INFO - Checking line for Office Groups: YES 156 36.36% 26 28.57% 77 46.95% 259 37.87%
+2025-12-04 15:09:38,533 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,533 - INFO - Row: YES | Absentee | 156
+2025-12-04 15:09:38,533 - INFO - Row: YES | Early | 26
+2025-12-04 15:09:38,533 - INFO - Row: YES | Election Day | 77
+2025-12-04 15:09:38,533 - INFO - Row: YES | Total | 259
+2025-12-04 15:09:38,533 - INFO - Checking line for Office Groups: NO 273 63.64% 65 71.43% 87 53.05% 425 62.13%
+2025-12-04 15:09:38,533 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,533 - INFO - Row: NO | Absentee | 273
+2025-12-04 15:09:38,533 - INFO - Row: NO | Early | 65
+2025-12-04 15:09:38,533 - INFO - Row: NO | Election Day | 87
+2025-12-04 15:09:38,533 - INFO - Row: NO | Total | 425
+2025-12-04 15:09:38,533 - INFO - Checking line for Office Groups: Cast Votes: 429 91.86% 91 91.00% 164 88.65% 684 90.96%
+2025-12-04 15:09:38,533 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,533 - INFO - Checking line for Office Groups: Under Votes: 38 8.14% 9 9.00% 21 11.35% 68 9.04%
+2025-12-04 15:09:38,533 - INFO - Checking line for Office Groups: REFERENDUM L, Vote For 1
+2025-12-04 15:09:38,533 - INFO - Checking line for Office Groups: YES 163 38.35% 37 41.57% 67 41.61% 267 39.56%
+2025-12-04 15:09:38,533 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,533 - INFO - Row: YES | Absentee | 163
+2025-12-04 15:09:38,533 - INFO - Row: YES | Early | 37
+2025-12-04 15:09:38,533 - INFO - Row: YES | Election Day | 67
+2025-12-04 15:09:38,533 - INFO - Row: YES | Total | 267
+2025-12-04 15:09:38,533 - INFO - Checking line for Office Groups: NO 262 61.65% 52 58.43% 94 58.39% 408 60.44%
+2025-12-04 15:09:38,533 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,533 - INFO - Row: NO | Absentee | 262
+2025-12-04 15:09:38,533 - INFO - Row: NO | Early | 52
+2025-12-04 15:09:38,533 - INFO - Row: NO | Election Day | 94
+2025-12-04 15:09:38,533 - INFO - Row: NO | Total | 408
+2025-12-04 15:09:38,533 - INFO - Checking line for Office Groups: Cast Votes: 425 91.01% 89 89.00% 161 87.03% 675 89.76%
+2025-12-04 15:09:38,533 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,533 - INFO - Checking line for Office Groups: Under Votes: 42 8.99% 11 11.00% 24 12.97% 77 10.24%
+2025-12-04 15:09:38,533 - INFO - Checking line for Office Groups: REFERENDUM M, Vote For 1
+2025-12-04 15:09:38,533 - INFO - Checking line for Office Groups: YES 209 50.61% 41 46.59% 70 45.75% 320 48.93%
+2025-12-04 15:09:38,533 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,533 - INFO - Row: YES | Absentee | 209
+2025-12-04 15:09:38,533 - INFO - Row: YES | Early | 41
+2025-12-04 15:09:38,533 - INFO - Row: YES | Election Day | 70
+2025-12-04 15:09:38,533 - INFO - Row: YES | Total | 320
+2025-12-04 15:09:38,533 - INFO - Checking line for Office Groups: NO 204 49.39% 47 53.41% 83 54.25% 334 51.07%
+2025-12-04 15:09:38,534 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,534 - INFO - Row: NO | Absentee | 204
+2025-12-04 15:09:38,534 - INFO - Row: NO | Early | 47
+2025-12-04 15:09:38,534 - INFO - Row: NO | Election Day | 83
+2025-12-04 15:09:38,534 - INFO - Row: NO | Total | 334
+2025-12-04 15:09:38,534 - INFO - Checking line for Office Groups: Cast Votes: 413 88.44% 88 88.00% 153 82.70% 654 86.97%
+2025-12-04 15:09:38,534 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,534 - INFO - Checking line for Office Groups: Under Votes: 54 11.56% 12 12.00% 32 17.30% 98 13.03%
+2025-12-04 15:09:38,534 - INFO - Checking line for Office Groups: REFERENDUM N, Vote For 1
+2025-12-04 15:09:38,534 - INFO - Checking line for Office Groups: YES 224 54.50% 42 47.19% 79 51.30% 345 52.75%
+2025-12-04 15:09:38,534 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,534 - INFO - Row: YES | Absentee | 224
+2025-12-04 15:09:38,534 - INFO - Row: YES | Early | 42
+2025-12-04 15:09:38,534 - INFO - Row: YES | Election Day | 79
+2025-12-04 15:09:38,534 - INFO - Row: YES | Total | 345
+2025-12-04 15:09:38,534 - INFO - Checking line for Office Groups: NO 187 45.50% 47 52.81% 75 48.70% 309 47.25%
+2025-12-04 15:09:38,534 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,534 - INFO - Row: NO | Absentee | 187
+2025-12-04 15:09:38,534 - INFO - Row: NO | Early | 47
+2025-12-04 15:09:38,534 - INFO - Row: NO | Election Day | 75
+2025-12-04 15:09:38,534 - INFO - Row: NO | Total | 309
+2025-12-04 15:09:38,534 - INFO - Checking line for Office Groups: Cast Votes: 411 88.01% 89 89.00% 154 83.24% 654 86.97%
+2025-12-04 15:09:38,534 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,534 - INFO - Checking line for Office Groups: Under Votes: 56 11.99% 11 11.00% 31 16.76% 98 13.03%
+2025-12-04 15:09:38,573 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,573 - INFO - New contest: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,573 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,573 - INFO - Checking line for Office Groups: Page 7 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,573 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,573 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,573 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:38,574 - INFO - Precinct detected: 1, ballots: 752
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: REFERENDUM O, Vote For 1
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: YES 176 41.90% 32 36.36% 70 46.67% 278 42.25%
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: NO 244 58.10% 56 63.64% 80 53.33% 380 57.75%
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: Cast Votes: 420 89.94% 88 88.00% 150 81.08% 658 87.50%
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: Under Votes: 47 10.06% 12 12.00% 35 18.92% 94 12.50%
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: BALLOT QUESTION 3C, Vote For 1
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: YES 199 45.02% 42 47.73% 87 51.48% 328 46.92%
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: NO 243 54.98% 46 52.27% 82 48.52% 371 53.08%
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: Cast Votes: 442 94.65% 88 88.00% 169 91.35% 699 92.95%
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: Under Votes: 25 5.35% 12 12.00% 16 8.65% 53 7.05%
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: Page 7 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: Precinct 1 (Ballots Cast: 752)
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: REFERENDUM O, Vote For 1
+2025-12-04 15:09:38,574 - INFO - Checking line for Office Groups: YES 176 41.90% 32 36.36% 70 46.67% 278 42.25%
+2025-12-04 15:09:38,575 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,575 - INFO - Row: YES | Absentee | 176
+2025-12-04 15:09:38,575 - INFO - Row: YES | Early | 32
+2025-12-04 15:09:38,575 - INFO - Row: YES | Election Day | 70
+2025-12-04 15:09:38,575 - INFO - Row: YES | Total | 278
+2025-12-04 15:09:38,575 - INFO - Checking line for Office Groups: NO 244 58.10% 56 63.64% 80 53.33% 380 57.75%
+2025-12-04 15:09:38,575 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,575 - INFO - Row: NO | Absentee | 244
+2025-12-04 15:09:38,575 - INFO - Row: NO | Early | 56
+2025-12-04 15:09:38,575 - INFO - Row: NO | Election Day | 80
+2025-12-04 15:09:38,575 - INFO - Row: NO | Total | 380
+2025-12-04 15:09:38,575 - INFO - Checking line for Office Groups: Cast Votes: 420 89.94% 88 88.00% 150 81.08% 658 87.50%
+2025-12-04 15:09:38,575 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,575 - INFO - Checking line for Office Groups: Under Votes: 47 10.06% 12 12.00% 35 18.92% 94 12.50%
+2025-12-04 15:09:38,575 - INFO - Checking line for Office Groups: BALLOT QUESTION 3C, Vote For 1
+2025-12-04 15:09:38,575 - INFO - Checking line for Office Groups: YES 199 45.02% 42 47.73% 87 51.48% 328 46.92%
+2025-12-04 15:09:38,575 - WARNING - No party found for candidate: YES
+2025-12-04 15:09:38,575 - INFO - Row: YES | Absentee | 199
+2025-12-04 15:09:38,575 - INFO - Row: YES | Early | 42
+2025-12-04 15:09:38,575 - INFO - Row: YES | Election Day | 87
+2025-12-04 15:09:38,575 - INFO - Row: YES | Total | 328
+2025-12-04 15:09:38,575 - INFO - Checking line for Office Groups: NO 243 54.98% 46 52.27% 82 48.52% 371 53.08%
+2025-12-04 15:09:38,575 - WARNING - No party found for candidate: NO
+2025-12-04 15:09:38,575 - INFO - Row: NO | Absentee | 243
+2025-12-04 15:09:38,575 - INFO - Row: NO | Early | 46
+2025-12-04 15:09:38,575 - INFO - Row: NO | Election Day | 82
+2025-12-04 15:09:38,575 - INFO - Row: NO | Total | 371
+2025-12-04 15:09:38,575 - INFO - Checking line for Office Groups: Cast Votes: 442 94.65% 88 88.00% 169 91.35% 699 92.95%
+2025-12-04 15:09:38,575 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,575 - INFO - Checking line for Office Groups: Under Votes: 25 5.35% 12 12.00% 16 8.65% 53 7.05%
+2025-12-04 15:09:38,725 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,725 - INFO - New contest: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,725 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Page 8 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Precinct 2 (Ballots Cast: 802)
+2025-12-04 15:09:38,726 - INFO - Precinct detected: 2, ballots: 802
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: PRESIDENTIAL ELECTORS, Vote For 1
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: John McCain / Sarah Palin 363 65.64% 31 59.62% 123 64.40% 517 64.95%
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Barack Obama / Joe Biden 186 33.63% 19 36.54% 64 33.51% 269 33.79%
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Chuck Baldwin / Darrell L. Castle 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Bob Barr / Wayne A. Root 0 0.00% 1 1.92% 0 0.00% 1 0.13%
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Cynthia McKinney / Rosa A. Clemente 0 0.00% 0 0.00% 2 1.05% 2 0.25%
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Jonathan E. Allen / Jeffrey D. Stath 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Gene C. Amondson / Leroy J. Pletten 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: James Harris / Alyson Kennedy 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Charles Jay / Dan Sallis, Jr 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Alan Keyes / Brian Rohrbough 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Gloria La Riva / Robert Moses 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,726 - INFO - Checking line for Office Groups: Bradford Lyttle / Abraham Bassford 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Frank Edward McEnulty / David Mangan 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Brian Moore / Stewart A. Alexander 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Ralph Nader / Matt Gonzalez 4 0.72% 1 1.92% 2 1.05% 7 0.88%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Thomas Robert Stevens / Alden Link 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Cast Votes: 553 98.93% 52 100.00% 191 100.00% 796 99.25%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Over Votes: 2 0.36% 0 0.00% 0 0.00% 2 0.25%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Under Votes: 4 0.72% 0 0.00% 0 0.00% 4 0.50%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: UNITED STATES SENATOR, Vote For 1
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Bob Schaffer 290 52.92% 24 48.00% 103 55.68% 417 53.26%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Mark Udall 230 41.97% 22 44.00% 70 37.84% 322 41.12%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Bob Kinsey 6 1.09% 1 2.00% 3 1.62% 10 1.28%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Douglas "Dayhorse" Campbell 22 4.01% 3 6.00% 9 4.86% 34 4.34%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Gary Cooper (W) 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Bruce E. Lohmiller (W) 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Buddy Moore (W) 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Cast Votes: 548 98.03% 50 96.15% 185 96.86% 783 97.63%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 1 0.52% 1 0.12%
+2025-12-04 15:09:38,727 - INFO - Checking line for Office Groups: Under Votes: 11 1.97% 2 3.85% 5 2.62% 18 2.24%
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: REPRESENTATIVE TO THE 111TH UNITED STATES CONGRESS - DISTRICT 3, Vote For 1
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: John T. Salazar 282 50.90% 30 58.82% 93 49.47% 405 51.07%
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: Wayne Wolf 272 49.10% 21 41.18% 95 50.53% 388 48.93%
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: Cast Votes: 554 99.11% 51 98.08% 188 98.43% 793 98.88%
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: Under Votes: 5 0.89% 1 1.92% 3 1.57% 9 1.12%
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: STATE BOARD OF EDUCATION - CONGRESSIONAL DISTRICT 3, Vote For 1
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: Jill L. Brake 183 34.79% 25 50.00% 59 33.15% 267 35.41%
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: Marcia Neal 343 65.21% 25 50.00% 119 66.85% 487 64.59%
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: Cast Votes: 526 94.10% 50 96.15% 178 93.19% 754 94.01%
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: Under Votes: 33 5.90% 2 3.85% 13 6.81% 48 5.99%
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: 2008 General Election Precinct report — Official
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: DELTA COUNTY — GENERAL ELECTION — November 04, 2008
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: Page 8 of 141 11/20/2008 02:21 PM
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: Total Number of Voters : 15,374 of 16,565 = 92.81% Precincts Reporting 20 of 21 = 95.24%
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: Party Candidate Absentee Early Election Total
+2025-12-04 15:09:38,728 - INFO - Checking line for Office Groups: Precinct 2 (Ballots Cast: 802)
+2025-12-04 15:09:38,729 - INFO - Checking line for Office Groups: PRESIDENTIAL ELECTORS, Vote For 1
+2025-12-04 15:09:38,729 - INFO - Checking line for Office Groups: John McCain / Sarah Palin 363 65.64% 31 59.62% 123 64.40% 517 64.95%
+2025-12-04 15:09:38,729 - INFO - Row: John McCain / Sarah | Absentee | 363
+2025-12-04 15:09:38,729 - INFO - Row: John McCain / Sarah | Early | 31
+2025-12-04 15:09:38,729 - INFO - Row: John McCain / Sarah | Election Day | 123
+2025-12-04 15:09:38,729 - INFO - Row: John McCain / Sarah | Total | 517
+2025-12-04 15:09:38,729 - INFO - Checking line for Office Groups: Barack Obama / Joe Biden 186 33.63% 19 36.54% 64 33.51% 269 33.79%
+2025-12-04 15:09:38,729 - INFO - Row: Barack Obama / Joe | Absentee | 186
+2025-12-04 15:09:38,729 - INFO - Row: Barack Obama / Joe | Early | 19
+2025-12-04 15:09:38,729 - INFO - Row: Barack Obama / Joe | Election Day | 64
+2025-12-04 15:09:38,729 - INFO - Row: Barack Obama / Joe | Total | 269
+2025-12-04 15:09:38,729 - INFO - Checking line for Office Groups: Chuck Baldwin / Darrell L. Castle 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,729 - INFO - Row: Chuck Baldwin / Darrell L. | Absentee | 0
+2025-12-04 15:09:38,729 - INFO - Row: Chuck Baldwin / Darrell L. | Early | 0
+2025-12-04 15:09:38,729 - INFO - Row: Chuck Baldwin / Darrell L. | Election Day | 0
+2025-12-04 15:09:38,729 - INFO - Row: Chuck Baldwin / Darrell L. | Total | 0
+2025-12-04 15:09:38,729 - INFO - Checking line for Office Groups: Bob Barr / Wayne A. Root 0 0.00% 1 1.92% 0 0.00% 1 0.13%
+2025-12-04 15:09:38,729 - INFO - Row: Bob Barr / Wayne A. | Absentee | 0
+2025-12-04 15:09:38,729 - INFO - Row: Bob Barr / Wayne A. | Early | 1
+2025-12-04 15:09:38,729 - INFO - Row: Bob Barr / Wayne A. | Election Day | 0
+2025-12-04 15:09:38,729 - INFO - Row: Bob Barr / Wayne A. | Total | 1
+2025-12-04 15:09:38,729 - INFO - Checking line for Office Groups: Cynthia McKinney / Rosa A. Clemente 0 0.00% 0 0.00% 2 1.05% 2 0.25%
+2025-12-04 15:09:38,729 - INFO - Row: Cynthia McKinney / Rosa A. | Absentee | 0
+2025-12-04 15:09:38,729 - INFO - Row: Cynthia McKinney / Rosa A. | Early | 0
+2025-12-04 15:09:38,729 - INFO - Row: Cynthia McKinney / Rosa A. | Election Day | 2
+2025-12-04 15:09:38,729 - INFO - Row: Cynthia McKinney / Rosa A. | Total | 2
+2025-12-04 15:09:38,729 - INFO - Checking line for Office Groups: Jonathan E. Allen / Jeffrey D. Stath 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,729 - INFO - Row: Jonathan E. Allen / Jeffrey D. | Absentee | 0
+2025-12-04 15:09:38,729 - INFO - Row: Jonathan E. Allen / Jeffrey D. | Early | 0
+2025-12-04 15:09:38,729 - INFO - Row: Jonathan E. Allen / Jeffrey D. | Election Day | 0
+2025-12-04 15:09:38,729 - INFO - Row: Jonathan E. Allen / Jeffrey D. | Total | 0
+2025-12-04 15:09:38,729 - INFO - Checking line for Office Groups: Gene C. Amondson / Leroy J. Pletten 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,729 - INFO - Row: Gene C. Amondson / Leroy J. | Absentee | 0
+2025-12-04 15:09:38,729 - INFO - Row: Gene C. Amondson / Leroy J. | Early | 0
+2025-12-04 15:09:38,729 - INFO - Row: Gene C. Amondson / Leroy J. | Election Day | 0
+2025-12-04 15:09:38,730 - INFO - Row: Gene C. Amondson / Leroy J. | Total | 0
+2025-12-04 15:09:38,730 - INFO - Checking line for Office Groups: James Harris / Alyson Kennedy 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,730 - INFO - Row: James Harris / Alyson | Absentee | 0
+2025-12-04 15:09:38,730 - INFO - Row: James Harris / Alyson | Early | 0
+2025-12-04 15:09:38,730 - INFO - Row: James Harris / Alyson | Election Day | 0
+2025-12-04 15:09:38,730 - INFO - Row: James Harris / Alyson | Total | 0
+2025-12-04 15:09:38,730 - INFO - Checking line for Office Groups: Charles Jay / Dan Sallis, Jr 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,730 - WARNING - No party found for candidate: Charles Jay / Dan Sallis, Jr
+2025-12-04 15:09:38,730 - INFO - Row: Charles Jay / Dan Sallis, Jr | Absentee | 0
+2025-12-04 15:09:38,730 - INFO - Row: Charles Jay / Dan Sallis, Jr | Early | 0
+2025-12-04 15:09:38,730 - INFO - Row: Charles Jay / Dan Sallis, Jr | Election Day | 0
+2025-12-04 15:09:38,730 - INFO - Row: Charles Jay / Dan Sallis, Jr | Total | 0
+2025-12-04 15:09:38,730 - INFO - Checking line for Office Groups: Alan Keyes / Brian Rohrbough 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,730 - INFO - Row: Alan Keyes / Brian | Absentee | 0
+2025-12-04 15:09:38,730 - INFO - Row: Alan Keyes / Brian | Early | 0
+2025-12-04 15:09:38,730 - INFO - Row: Alan Keyes / Brian | Election Day | 0
+2025-12-04 15:09:38,730 - INFO - Row: Alan Keyes / Brian | Total | 0
+2025-12-04 15:09:38,730 - INFO - Checking line for Office Groups: Gloria La Riva / Robert Moses 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,730 - INFO - Row: Gloria La Riva / Robert | Absentee | 0
+2025-12-04 15:09:38,730 - INFO - Row: Gloria La Riva / Robert | Early | 0
+2025-12-04 15:09:38,730 - INFO - Row: Gloria La Riva / Robert | Election Day | 0
+2025-12-04 15:09:38,730 - INFO - Row: Gloria La Riva / Robert | Total | 0
+2025-12-04 15:09:38,730 - INFO - Checking line for Office Groups: Bradford Lyttle / Abraham Bassford 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,730 - INFO - Row: Bradford Lyttle / Abraham | Absentee | 0
+2025-12-04 15:09:38,730 - INFO - Row: Bradford Lyttle / Abraham | Early | 0
+2025-12-04 15:09:38,730 - INFO - Row: Bradford Lyttle / Abraham | Election Day | 0
+2025-12-04 15:09:38,730 - INFO - Row: Bradford Lyttle / Abraham | Total | 0
+2025-12-04 15:09:38,730 - INFO - Checking line for Office Groups: Frank Edward McEnulty / David Mangan 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,730 - INFO - Row: Frank Edward McEnulty / David | Absentee | 0
+2025-12-04 15:09:38,730 - INFO - Row: Frank Edward McEnulty / David | Early | 0
+2025-12-04 15:09:38,730 - INFO - Row: Frank Edward McEnulty / David | Election Day | 0
+2025-12-04 15:09:38,730 - INFO - Row: Frank Edward McEnulty / David | Total | 0
+2025-12-04 15:09:38,730 - INFO - Checking line for Office Groups: Brian Moore / Stewart A. Alexander 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,730 - INFO - Row: Brian Moore / Stewart A. | Absentee | 0
+2025-12-04 15:09:38,730 - INFO - Row: Brian Moore / Stewart A. | Early | 0
+2025-12-04 15:09:38,730 - INFO - Row: Brian Moore / Stewart A. | Election Day | 0
+2025-12-04 15:09:38,730 - INFO - Row: Brian Moore / Stewart A. | Total | 0
+2025-12-04 15:09:38,730 - INFO - Checking line for Office Groups: Ralph Nader / Matt Gonzalez 4 0.72% 1 1.92% 2 1.05% 7 0.88%
+2025-12-04 15:09:38,730 - INFO - Row: Ralph Nader / Matt | Absentee | 4
+2025-12-04 15:09:38,731 - INFO - Row: Ralph Nader / Matt | Early | 1
+2025-12-04 15:09:38,731 - INFO - Row: Ralph Nader / Matt | Election Day | 2
+2025-12-04 15:09:38,731 - INFO - Row: Ralph Nader / Matt | Total | 7
+2025-12-04 15:09:38,731 - INFO - Checking line for Office Groups: Thomas Robert Stevens / Alden Link 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,731 - INFO - Row: Thomas Robert Stevens / Alden | Absentee | 0
+2025-12-04 15:09:38,731 - INFO - Row: Thomas Robert Stevens / Alden | Early | 0
+2025-12-04 15:09:38,731 - INFO - Row: Thomas Robert Stevens / Alden | Election Day | 0
+2025-12-04 15:09:38,731 - INFO - Row: Thomas Robert Stevens / Alden | Total | 0
+2025-12-04 15:09:38,731 - INFO - Checking line for Office Groups: Cast Votes: 553 98.93% 52 100.00% 191 100.00% 796 99.25%
+2025-12-04 15:09:38,731 - INFO - Checking line for Office Groups: Over Votes: 2 0.36% 0 0.00% 0 0.00% 2 0.25%
+2025-12-04 15:09:38,731 - INFO - Checking line for Office Groups: Under Votes: 4 0.72% 0 0.00% 0 0.00% 4 0.50%
+2025-12-04 15:09:38,731 - INFO - Checking line for Office Groups: UNITED STATES SENATOR, Vote For 1
+2025-12-04 15:09:38,731 - INFO - Checking line for Office Groups: Bob Schaffer 290 52.92% 24 48.00% 103 55.68% 417 53.26%
+2025-12-04 15:09:38,731 - INFO - Row: Bob | Absentee | 290
+2025-12-04 15:09:38,731 - INFO - Row: Bob | Early | 24
+2025-12-04 15:09:38,731 - INFO - Row: Bob | Election Day | 103
+2025-12-04 15:09:38,731 - INFO - Row: Bob | Total | 417
+2025-12-04 15:09:38,731 - INFO - Checking line for Office Groups: Mark Udall 230 41.97% 22 44.00% 70 37.84% 322 41.12%
+2025-12-04 15:09:38,731 - INFO - Row: Mark | Absentee | 230
+2025-12-04 15:09:38,731 - INFO - Row: Mark | Early | 22
+2025-12-04 15:09:38,731 - INFO - Row: Mark | Election Day | 70
+2025-12-04 15:09:38,731 - INFO - Row: Mark | Total | 322
+2025-12-04 15:09:38,731 - INFO - Checking line for Office Groups: Bob Kinsey 6 1.09% 1 2.00% 3 1.62% 10 1.28%
+2025-12-04 15:09:38,731 - INFO - Row: Bob | Absentee | 6
+2025-12-04 15:09:38,731 - INFO - Row: Bob | Early | 1
+2025-12-04 15:09:38,731 - INFO - Row: Bob | Election Day | 3
+2025-12-04 15:09:38,731 - INFO - Row: Bob | Total | 10
+2025-12-04 15:09:38,731 - INFO - Checking line for Office Groups: Douglas "Dayhorse" Campbell 22 4.01% 3 6.00% 9 4.86% 34 4.34%
+2025-12-04 15:09:38,731 - INFO - Row: Douglas "Dayhorse" | Absentee | 22
+2025-12-04 15:09:38,731 - INFO - Row: Douglas "Dayhorse" | Early | 3
+2025-12-04 15:09:38,731 - INFO - Row: Douglas "Dayhorse" | Election Day | 9
+2025-12-04 15:09:38,731 - INFO - Row: Douglas "Dayhorse" | Total | 34
+2025-12-04 15:09:38,731 - INFO - Checking line for Office Groups: Gary Cooper (W) 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,731 - WARNING - No party found for candidate: Gary Cooper (W)
+2025-12-04 15:09:38,731 - INFO - Row: Gary Cooper (W) | Absentee | 0
+2025-12-04 15:09:38,731 - INFO - Row: Gary Cooper (W) | Early | 0
+2025-12-04 15:09:38,731 - INFO - Row: Gary Cooper (W) | Election Day | 0
+2025-12-04 15:09:38,731 - INFO - Row: Gary Cooper (W) | Total | 0
+2025-12-04 15:09:38,731 - INFO - Checking line for Office Groups: Bruce E. Lohmiller (W) 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,732 - WARNING - No party found for candidate: Bruce E. Lohmiller (W)
+2025-12-04 15:09:38,732 - INFO - Row: Bruce E. Lohmiller (W) | Absentee | 0
+2025-12-04 15:09:38,732 - INFO - Row: Bruce E. Lohmiller (W) | Early | 0
+2025-12-04 15:09:38,732 - INFO - Row: Bruce E. Lohmiller (W) | Election Day | 0
+2025-12-04 15:09:38,732 - INFO - Row: Bruce E. Lohmiller (W) | Total | 0
+2025-12-04 15:09:38,732 - INFO - Checking line for Office Groups: Buddy Moore (W) 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,732 - WARNING - No party found for candidate: Buddy Moore (W)
+2025-12-04 15:09:38,732 - INFO - Row: Buddy Moore (W) | Absentee | 0
+2025-12-04 15:09:38,732 - INFO - Row: Buddy Moore (W) | Early | 0
+2025-12-04 15:09:38,732 - INFO - Row: Buddy Moore (W) | Election Day | 0
+2025-12-04 15:09:38,732 - INFO - Row: Buddy Moore (W) | Total | 0
+2025-12-04 15:09:38,732 - INFO - Checking line for Office Groups: Cast Votes: 548 98.03% 50 96.15% 185 96.86% 783 97.63%
+2025-12-04 15:09:38,732 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 1 0.52% 1 0.12%
+2025-12-04 15:09:38,732 - INFO - Checking line for Office Groups: Under Votes: 11 1.97% 2 3.85% 5 2.62% 18 2.24%
+2025-12-04 15:09:38,732 - INFO - Checking line for Office Groups: REPRESENTATIVE TO THE 111TH UNITED STATES CONGRESS - DISTRICT 3, Vote For 1
+2025-12-04 15:09:38,732 - INFO - Checking line for Office Groups: John T. Salazar 282 50.90% 30 58.82% 93 49.47% 405 51.07%
+2025-12-04 15:09:38,732 - INFO - Row: John T. | Absentee | 282
+2025-12-04 15:09:38,732 - INFO - Row: John T. | Early | 30
+2025-12-04 15:09:38,732 - INFO - Row: John T. | Election Day | 93
+2025-12-04 15:09:38,732 - INFO - Row: John T. | Total | 405
+2025-12-04 15:09:38,732 - INFO - Checking line for Office Groups: Wayne Wolf 272 49.10% 21 41.18% 95 50.53% 388 48.93%
+2025-12-04 15:09:38,732 - INFO - Row: Wayne | Absentee | 272
+2025-12-04 15:09:38,732 - INFO - Row: Wayne | Early | 21
+2025-12-04 15:09:38,732 - INFO - Row: Wayne | Election Day | 95
+2025-12-04 15:09:38,732 - INFO - Row: Wayne | Total | 388
+2025-12-04 15:09:38,732 - INFO - Checking line for Office Groups: Cast Votes: 554 99.11% 51 98.08% 188 98.43% 793 98.88%
+2025-12-04 15:09:38,732 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,732 - INFO - Checking line for Office Groups: Under Votes: 5 0.89% 1 1.92% 3 1.57% 9 1.12%
+2025-12-04 15:09:38,732 - INFO - Checking line for Office Groups: STATE BOARD OF EDUCATION - CONGRESSIONAL DISTRICT 3, Vote For 1
+2025-12-04 15:09:38,732 - INFO - Checking line for Office Groups: Jill L. Brake 183 34.79% 25 50.00% 59 33.15% 267 35.41%
+2025-12-04 15:09:38,732 - INFO - Row: Jill L. | Absentee | 183
+2025-12-04 15:09:38,732 - INFO - Row: Jill L. | Early | 25
+2025-12-04 15:09:38,733 - INFO - Row: Jill L. | Election Day | 59
+2025-12-04 15:09:38,733 - INFO - Row: Jill L. | Total | 267
+2025-12-04 15:09:38,733 - INFO - Checking line for Office Groups: Marcia Neal 343 65.21% 25 50.00% 119 66.85% 487 64.59%
+2025-12-04 15:09:38,733 - INFO - Row: Marcia | Absentee | 343
+2025-12-04 15:09:38,733 - INFO - Row: Marcia | Early | 25
+2025-12-04 15:09:38,733 - INFO - Row: Marcia | Election Day | 119
+2025-12-04 15:09:38,733 - INFO - Row: Marcia | Total | 487
+2025-12-04 15:09:38,733 - INFO - Checking line for Office Groups: Cast Votes: 526 94.10% 50 96.15% 178 93.19% 754 94.01%
+2025-12-04 15:09:38,733 - INFO - Checking line for Office Groups: Over Votes: 0 0.00% 0 0.00% 0 0.00% 0 0.00%
+2025-12-04 15:09:38,733 - INFO - Checking line for Office Groups: Under Votes: 33 5.90% 2 3.85% 13 6.81% 48 5.99%
+2025-12-04 15:09:38,733 - INFO - Chunk complete: 472 rows, 8 pages
