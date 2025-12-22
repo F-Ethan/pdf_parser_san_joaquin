@@ -22,6 +22,7 @@ import pdfplumber
 import re
 import numpy as np
 from pathlib import Path
+from pdfplumber import PDF
 from datetime import datetime
 from typing import Dict, List, Tuple, Optional
 
@@ -32,7 +33,7 @@ BASE_DIR = Path(__file__).parent.parent
 INPUT_DIR  = BASE_DIR / "input"
 OUTPUT_DIR = BASE_DIR / "output"
 LOG_DIR    = BASE_DIR / "logs"
-LOG_FILE   = LOG_DIR / "parser.log"          # <-- this is the actual file
+LOG_FILE   = LOG_DIR / "parser.log"          
 
 # ==============================
 # Logging Setup — ONE CLEAN LOG PER RUN (100% FIXED)
@@ -121,18 +122,40 @@ class Event:
     def __repr__(self):
         return f"Event({self.county} | {self.event_type} | {self.date} | {self.voters} voters | {self.ballots} ballots)"
     
-class Precinct:
-    def __init__(self, id_or_name: str):
-        self.id = id_or_name.strip()
-        self.name = self.id
-        self.key = self.id.replace(" ", "").upper()
-        self.registered_voters = 0
-        self.ballots_cast = 0
-        self.votes_by_candidate = {}  # For Phase 3
-        self.turnout_by_jurisdiction = {}
+class TurnoutEntry:
+    def __init__(self, jurisdiction: str, vote_mode: str, registered: int, cast: int, pct: float):
+        self.jurisdiction = jurisdiction.strip()
+        self.vote_mode = vote_mode.strip()  # "Polling OS", "Vote By Mail", "Total", etc.
+        self.registered_voters = registered
+        self.ballots_cast = cast
+        self.turnout_pct = pct
+
+        # Unique identifier
+        self.id = f"{hash(self.jurisdiction + self.vote_mode) & 0xFFFFFF:06X}"
+        self.name = f"{self.jurisdiction} — {self.vote_mode}"
 
     def __repr__(self):
-        return f"Precinct({self.id}: {self.registered_voters} reg, {self.ballots_cast} cast)"
+        return f"TurnoutEntry({self.name}: {self.registered_voters:,} reg, {self.ballots_cast:,} cast, {self.turnout_pct:.2f}%)"
+
+
+class TurnoutGroup:
+    def __init__(self, name: str):
+        self.name = name.strip()
+        self.jurisdictions: List[str] = []
+        self.entries: List[TurnoutEntry] = []
+        self.group_total_entry: Optional[TurnoutEntry] = None  # The aggregate "Total" for the group
+
+    def add_entry(self, entry: TurnoutEntry):
+        self.entries.append(entry)
+        if entry.jurisdiction not in self.jurisdictions:
+            self.jurisdictions.append(entry.jurisdiction)
+
+    def set_group_total(self, entry: TurnoutEntry):
+        if entry.vote_mode == "Total":
+            self.group_total_entry = entry
+
+    def __repr__(self):
+        return f"TurnoutGroup('{self.name}', {len(self.jurisdictions)} jurisdictions, {len(self.entries)} entries)"
 
 
 # ==============================
@@ -144,14 +167,23 @@ class Precinct:
 
 
 class SanJoaquinParser:
+    pdf: Optional[PDF] = None
+
     def __init__(self, pdf_path: Path):
         self.pdf_path = pdf_path
         self.filename = pdf_path.stem
-        self.pdf = None
+        self.pdf: Optional[PDF] = None
 
         self.event = Event()
-        self.precincts: Dict[str, Precinct] = {}
-        self.results: List[Tuple[str, str, str, str, str, int]] = []
+
+        # Phase 1: Countywide contests and candidates (unchanged)
+        # Phase 3: Detailed precinct-level results (to be implemented later)
+        # self.precincts: Dict[str, Precinct] = {}                    # Will hold real precincts in Phase 3
+        self.results: List[Tuple[str, str, str, str, str, int]] = []  # Flat results placeholder for Phase 3
+
+        # Phase 2: Hierarchical turnout data (new structure)
+        self.turnout_groups: List[TurnoutGroup] = []
+        self.turnout_entries: Dict[str, TurnoutEntry] = {}  # id → TurnoutEntry for quick lookup
 
     def run(self):
         logger.info(f"Starting parsing of: {self.pdf_path.name}")
@@ -295,7 +327,7 @@ class SanJoaquinParser:
         contests = []
 
         for page_num in range(7, 21):
-            if page_num >= len(self.pdf.pages):
+            if page_num >= len(self.pdf.pages): 
                 break
             page = self.pdf.pages[page_num]
             text = get_clean_text(page)
@@ -361,31 +393,20 @@ class SanJoaquinParser:
 
 
     def parse_precinct_turnout(self):
-        logger.info("PHASE 2: Parsing precinct turnout (registered voters + ballots cast)")
+        logger.info("PHASE 2: Parsing hierarchical turnout with persistent state across pages")
 
         def get_text(page):
-            """
-            Returns clean, human-readable text from a pdfplumber page.
-            Mimics manual copy-paste behavior. Works reliably across all sections.
-            """
-            # Primary method: best visual flow, closest to copy-paste
             text = page.extract_text(
                 x_tolerance=3,
                 y_tolerance=3,
                 layout=True,
                 keep_blank_chars=False
             )
-
-            # Fallback 1: simpler extraction
             if not text or len(text.strip()) < 50:
                 text = page.extract_text(x_tolerance=2, y_tolerance=5)
-
-            # Fallback 2: nuclear option
             if not text or len(text.strip()) < 50:
                 text = page.extract_text() or ""
-
             return text.strip()
-
 
         VOTE_MODE_RE = re.compile(
             r'^(Polling OS|Polling TS|Vote By Mail|Provisional|Total)\s+'
@@ -395,12 +416,32 @@ class SanJoaquinParser:
             re.IGNORECASE
         )
 
-        current_jurisdiction = "San Joaquin County (Countywide)"  # default
-        turnout_entries = []  # List of dicts — will become pseudo-precincts
+        JURISDICTION_RE = re.compile(r'^\*\d+\s+\d+\s+(.+)$', re.IGNORECASE)
 
-        for page_num in range(22, 27):
-            if page_num >= len(self.pdf.pages):
-                break
+        # Common page header patterns to skip
+        HEADER_PATTERNS = [
+            r'^San Joaquin County$',
+            r'^Date:\d{2}/\d{2}/\d{2,4}$',
+            r'^Time:\d{2}:\d{2}:\d{2}$',
+            r'^(General|Primary|Special) Election$',
+            r'^Page:\d+ of \d+$',
+            r'^November \d{1,2}, \d{4}$',
+            r'^Final Official Results - Statement of Votes Cast By District$',
+            r'^TURN OUT$',  # Truncated header
+            r'^Reg\. Voters\s+Cards Cast\s+%$',
+            r'^Turnout$',
+        ]
+        HEADER_RE = re.compile('|'.join(HEADER_PATTERNS), re.IGNORECASE)
+
+        self.turnout_groups: List[TurnoutGroup] = []
+        self.turnout_entries: Dict[str, TurnoutEntry] = {}
+
+        current_group: Optional[TurnoutGroup] = None
+        current_jurisdiction: Optional[str] = None
+        expecting_group_total = False
+
+        # Page range may need adjustment based on actual PDF; extend if necessary
+        for page_num in range(21, 27):
             page = self.pdf.pages[page_num]
             text = get_text(page)
             if not text:
@@ -409,48 +450,90 @@ class SanJoaquinParser:
             lines = [ln.strip() for ln in text.splitlines() if ln.strip()]
 
             for raw in lines:
-                logger.info(f"line: {raw}")
+                logger.debug(f"Page {page_num+1} | {raw}")
 
-                # === Detect new jurisdiction ===
-                # Any line that is NOT a vote mode line and not just numbers
-                if not raw.startswith(("Polling", "Vote By Mail", "Provisional", "Total")):
-                    if len(raw) > 5 and not raw.replace(" ", "").isdigit():
-                        current_jurisdiction = raw.strip()
-                        logger.info(f"NEW JURISDICTION → {current_jurisdiction}")
+                # Skip known header lines
+                if HEADER_RE.match(raw):
+                    logger.debug(f"  → Skipping header: {raw}")
+                    continue
 
-                # === Parse vote mode line ===
-                if m := VOTE_MODE_RE.match(raw):
+                # 1. New turnout group (e.g., "County", "United States Representative")
+                if raw in {"County", "City", "United States Representative", "State Senate", "State Assembly",
+                        "Board of Education"} or raw.endswith("District"):
+                    if current_group:
+                        self.turnout_groups.append(current_group)
+                    current_group = TurnoutGroup(name=raw)
+                    current_jurisdiction = None
+                    expecting_group_total = False
+                    logger.info(f"NEW TURNOUT GROUP → {raw}")
+
+                # 2. Individual jurisdiction (starts with "*code code Name")
+                elif m := JURISDICTION_RE.match(raw):
+                    jur_name = m.group(1).strip()
+                    if "County Of San Joaquin" in jur_name:
+                        jur_name = "San Joaquin County"
+                    current_jurisdiction = jur_name
+                    expecting_group_total = False
+                    logger.info(f"  NEW JURISDICTION → {current_jurisdiction}")
+
+                # 3. Standalone "Total" → signals start of group aggregate block
+                elif raw == "Total" and current_group and current_jurisdiction is None and not expecting_group_total:
+                    expecting_group_total = True
+                    logger.info(f"  STARTING GROUP-LEVEL TOTAL for {current_group.name}")
+
+                # 4. Vote mode data line
+                elif m := VOTE_MODE_RE.match(raw):
                     vote_mode = m.group(1).strip()
                     registered = int(m.group(2).replace(',', ''))
                     cast = int(m.group(3).replace(',', ''))
                     pct = float(m.group(4))
 
-                    # Create a unique "precinct" name
-                    precinct_name = f"{current_jurisdiction} — {vote_mode}"
-                    precinct_id = f"{hash(current_jurisdiction + vote_mode) & 0xFFFFFF:06X}"  # short unique ID
+                    # Determine context
+                    if expecting_group_total:
+                        jur_name = f"{current_group.name} (Aggregate)"
+                    elif current_jurisdiction:
+                        jur_name = current_jurisdiction
+                    else:
+                        logger.warning(f"Vote mode line outside valid context (skipped): {raw}")
+                        continue
 
-                    # Create precinct object
-                    precinct = Precinct(id_or_name=precinct_id)
-                    precinct.name = precinct_name
-                    precinct.jurisdiction = current_jurisdiction
-                    precinct.vote_mode = vote_mode
-                    precinct.registered_voters = registered
-                    precinct.ballots_cast = cast
-                    precinct.turnout_pct = pct
+                    entry = TurnoutEntry(
+                        jurisdiction=jur_name,
+                        vote_mode=vote_mode,
+                        registered=registered,
+                        cast=cast,
+                        pct=pct
+                    )
 
-                    # Store
-                    self.precincts[precinct_id] = precinct
-                    turnout_entries.append(precinct)
+                    self.turnout_entries[entry.id] = entry
+                    if current_group:
+                        current_group.add_entry(entry)
+                        if expecting_group_total and vote_mode == "Total":
+                            current_group.set_group_total(entry)
+                            expecting_group_total = False
+                            logger.info(f"  GROUP TOTAL COMPLETE → {entry.name}")
 
-                    logger.info(f"PRECINCT → {precinct_name} | {registered:,} reg → {cast:,} cast ({pct:.2f}%)")
+                    logger.info(f"    {entry.name} | {registered:,} reg → {cast:,} cast ({pct:.2f}%)")
 
-        # === Update countywide totals ===
-        countywide = next((p for p in turnout_entries if "Countywide" in p.jurisdiction and p.vote_mode == "Total"), None)
-        if countywide:
-            self.event.voters = str(countywide.registered_voters)
-            self.event.ballots = str(countywide.ballots_cast)
+                    # After processing a jurisdiction's "Total", clear it for the next one
+                    if vote_mode == "Total" and not expecting_group_total and current_jurisdiction:
+                        logger.debug(f"  Jurisdiction complete: {current_jurisdiction}")
+                        current_jurisdiction = None
 
-        logger.info(f"PHASE 2 DONE: {len(turnout_entries)} vote-mode entries parsed across {len(set(p.jurisdiction for p in turnout_entries))} jurisdictions")
+        # Append the final group after loop ends
+        if current_group:
+            self.turnout_groups.append(current_group)
+
+        # Extract countywide totals from County group aggregate
+        county_group = next((g for g in self.turnout_groups if g.name == "County"), None)
+        if county_group and county_group.group_total_entry:
+            self.event.voters = str(county_group.group_total_entry.registered_voters)
+            self.event.ballots = str(county_group.group_total_entry.ballots_cast)
+            logger.info(f"Countywide totals updated from County group aggregate")
+        else:
+            logger.warning("County group aggregate not found; countywide totals may be incomplete")
+
+        logger.info(f"PHASE 2 COMPLETE: {len(self.turnout_groups)} groups, {len(self.turnout_entries)} entries parsed")
 
 
     def save_results(self):
@@ -484,19 +567,43 @@ class SanJoaquinParser:
                         f.write(f"     → {cand.name}{party} — {cand.total_votes:,} votes\n")
                     f.write("\n")
 
-                # === PRECINCT TURNOUT SUMMARY ===
+                                # === HIERARCHICAL TURNOUT SUMMARY (PHASE 2) ===
                 f.write("="*70 + "\n")
-                f.write("PRECINCT TURNOUT SUMMARY (PHASE 2)\n")
+                f.write("TURNOUT SUMMARY BY GROUP AND JURISDICTION (PHASE 2)\n")
                 f.write("="*70 + "\n")
 
-                total_reg = sum(p.registered_voters for p in self.precincts.values() if hasattr(p, 'registered_voters'))
-                total_cast = sum(p.ballots_cast for p in self.precincts.values() if hasattr(p, 'ballots_cast'))
-                turnout_pct = (total_cast / total_reg * 100) if total_reg > 0 else 0
+                # Find the County group and its aggregate Total entry for countywide figures
+                county_group = next((g for g in self.turnout_groups if g.name == "County"), None)
+                if county_group and county_group.group_total_entry and county_group.group_total_entry.vote_mode == "Total":
+                    overall_reg = county_group.group_total_entry.registered_voters
+                    overall_cast = county_group.group_total_entry.ballots_cast
+                    overall_pct = county_group.group_total_entry.turnout_pct
+                else:
+                    # Fallback: sum all entries (less accurate if multiple groups exist)
+                    overall_reg = sum(e.registered_voters for e in self.turnout_entries.values())
+                    overall_cast = sum(e.ballots_cast for e in self.turnout_entries.values())
+                    overall_pct = (overall_cast / overall_reg * 100) if overall_reg > 0 else 0
 
-                f.write(f"Total Precincts Parsed     : {len(self.precincts)}\n")
-                f.write(f"Total Registered Voters    : {total_reg:,}\n")
-                f.write(f"Total Ballots Cast         : {total_cast:,}\n")
-                f.write(f"Overall Turnout            : {turnout_pct:.2f}%\n\n")
+                f.write(f"Total Turnout Groups       : {len(self.turnout_groups)}\n")
+                f.write(f"Total Turnout Entries      : {len(self.turnout_entries)}\n")
+                f.write(f"Countywide Registered Voters : {overall_reg:,}\n")
+                f.write(f"Countywide Ballots Cast      : {overall_cast:,}\n")
+                f.write(f"Countywide Turnout           : {overall_pct:.2f}%\n\n")
+
+                # Optional: Detailed list of groups and their aggregates
+                f.write("Turnout by Group:\n")
+                f.write("-" * 50 + "\n")
+                for group in self.turnout_groups:
+                    if group.group_total_entry:
+                        g_reg = group.group_total_entry.registered_voters
+                        g_cast = group.group_total_entry.ballots_cast
+                        g_pct = group.group_total_entry.turnout_pct
+                    else:
+                        g_reg = sum(e.registered_voters for e in group.entries if e.vote_mode == "Total")
+                        g_cast = sum(e.ballots_cast for e in group.entries if e.vote_mode == "Total")
+                        g_pct = (g_cast / g_reg * 100) if g_reg > 0 else 0
+
+                    f.write(f"{group.name:<35} | Reg: {g_reg:8,} | Cast: {g_cast:8,} | Turnout: {g_pct:5.2f}%\n")
 
                 # Optional: list all precincts (comment out if too long)
                 f.write("Precinct-level Turnout:\n")
